@@ -921,16 +921,6 @@
         "has_chart_data": false
       },
       {
-        "id": "da4be000-9b3b-4ea1-ba71-f1001391e534",
-        "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.2,
-        "version": "BUDDiES PLUS",
-        "release_date": "2024-08-30T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": false
-      },
-      {
         "id": "18da656c-286b-4164-b492-faabccdea245",
         "difficulty": "master",
         "level": "14",
@@ -939,6 +929,16 @@
         "release_date": "2024-08-30T01:00:00+00:00",
         "notes_designer": "メロンポップ",
         "has_chart_data": true
+      },
+      {
+        "id": "da4be000-9b3b-4ea1-ba71-f1001391e534",
+        "difficulty": "advanced",
+        "level": "8",
+        "internal_level": 8.2,
+        "version": "BUDDiES PLUS",
+        "release_date": "2024-08-30T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": false
       }
     ]
   },
@@ -1054,8 +1054,8 @@
       {
         "id": "337a74aa-e6f1-4ef4-af51-c3f5de4c03b2",
         "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "MURASAKi PLUS",
         "release_date": "2017-09-07T01:00:00+00:00",
         "notes_designer": null,
@@ -3096,16 +3096,6 @@
     "gamerch_id": "533830",
     "charts": [
       {
-        "id": "af6d27d0-d7ff-4455-8dca-2cc5b8652032",
-        "difficulty": "advanced",
-        "level": "9",
-        "internal_level": 9.5,
-        "version": "GreeN",
-        "release_date": "2013-07-11T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": false
-      },
-      {
         "id": "74ff27bd-70cc-4ec6-a6bb-37b5e24fd29e",
         "difficulty": "remaster",
         "level": "14",
@@ -3114,6 +3104,16 @@
         "release_date": "2020-10-23T01:00:00+00:00",
         "notes_designer": "はっぴー",
         "has_chart_data": true
+      },
+      {
+        "id": "af6d27d0-d7ff-4455-8dca-2cc5b8652032",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.5,
+        "version": "GreeN",
+        "release_date": "2013-07-11T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": false
       },
       {
         "id": "f8c344c1-7c21-44c1-b7e6-5e34774fc85b",
@@ -3351,6 +3351,16 @@
     "gamerch_id": "533606",
     "charts": [
       {
+        "id": "4368f6b0-fc87-4724-aa0e-e600f74711a7",
+        "difficulty": "expert",
+        "level": "9+",
+        "internal_level": 9.9,
+        "version": "PRiSM PLUS",
+        "release_date": "2025-07-13T01:00:00+00:00",
+        "notes_designer": "Jack",
+        "has_chart_data": true
+      },
+      {
         "id": "af857540-5310-4a23-8f02-1f743b8e5dd2",
         "difficulty": "basic",
         "level": "2",
@@ -3369,16 +3379,6 @@
         "release_date": "2025-07-13T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
-      },
-      {
-        "id": "4368f6b0-fc87-4724-aa0e-e600f74711a7",
-        "difficulty": "expert",
-        "level": "9+",
-        "internal_level": 9.9,
-        "version": "PRiSM PLUS",
-        "release_date": "2025-07-13T01:00:00+00:00",
-        "notes_designer": "Jack",
-        "has_chart_data": true
       },
       {
         "id": "4c9e840d-0be4-419f-bdd1-aa738c2b93d3",
@@ -3579,20 +3579,20 @@
     "gamerch_id": "533842",
     "charts": [
       {
-        "id": "fe8ee0ac-09e5-4052-8c9e-55ff53792184",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "0c032152-335d-4288-91e3-36c62b7f8091",
+        "difficulty": "advanced",
+        "level": "8",
+        "internal_level": 8,
         "version": "でらっくす PLUS",
         "release_date": "2020-01-23T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "0c032152-335d-4288-91e3-36c62b7f8091",
-        "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8,
+        "id": "fe8ee0ac-09e5-4052-8c9e-55ff53792184",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "でらっくす PLUS",
         "release_date": "2020-01-23T01:00:00+00:00",
         "notes_designer": null,
@@ -4012,6 +4012,16 @@
     "gamerch_id": "533714",
     "charts": [
       {
+        "id": "3b7e48b1-098e-4c6a-a377-9f6ca77016de",
+        "difficulty": "remaster",
+        "level": "14",
+        "internal_level": 14.3,
+        "version": "でらっくす",
+        "release_date": "2019-09-20T01:00:00+00:00",
+        "notes_designer": "サファ太",
+        "has_chart_data": true
+      },
+      {
         "id": "a10a321e-4293-4838-beef-8308ab56a1ac",
         "difficulty": "expert",
         "level": "11+",
@@ -4030,16 +4040,6 @@
         "release_date": "2019-08-09T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
-      },
-      {
-        "id": "3b7e48b1-098e-4c6a-a377-9f6ca77016de",
-        "difficulty": "remaster",
-        "level": "14",
-        "internal_level": 14.3,
-        "version": "でらっくす",
-        "release_date": "2019-09-20T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
       },
       {
         "id": "934860fe-7f10-4964-b376-61187dabcf64",
@@ -5022,6 +5022,16 @@
     "gamerch_id": "534569",
     "charts": [
       {
+        "id": "b80cb934-d257-4346-8012-1ab4b4f58c0a",
+        "difficulty": "remaster",
+        "level": "13+",
+        "internal_level": 13.7,
+        "version": "MAGiCAL",
+        "release_date": "2026-10-16T01:00:00+00:00",
+        "notes_designer": "Luxizhel",
+        "has_chart_data": true
+      },
+      {
         "id": "eaf3d287-3fed-48ad-8947-8451fe9ebc0a",
         "difficulty": "master",
         "level": "13",
@@ -5060,16 +5070,6 @@
         "release_date": "2026-10-16T01:00:00+00:00",
         "notes_designer": "はっぴー",
         "has_chart_data": false
-      },
-      {
-        "id": "b80cb934-d257-4346-8012-1ab4b4f58c0a",
-        "difficulty": "remaster",
-        "level": "13+",
-        "internal_level": 13.7,
-        "version": "MAGiCAL",
-        "release_date": "2026-10-16T01:00:00+00:00",
-        "notes_designer": "Luxizhel",
-        "has_chart_data": true
       }
     ]
   },
@@ -5636,16 +5636,6 @@
     "gamerch_id": "534287",
     "charts": [
       {
-        "id": "5c61e09f-1b4c-4265-9356-13d148cc6f70",
-        "difficulty": "master",
-        "level": "12",
-        "internal_level": 12.1,
-        "version": "FiNALE",
-        "release_date": "2019-05-24T01:00:00+00:00",
-        "notes_designer": "緑風 犬三郎",
-        "has_chart_data": true
-      },
-      {
         "id": "259c85dc-6318-4be6-894d-db6b8b07f680",
         "difficulty": "advanced",
         "level": "7+",
@@ -5663,6 +5653,16 @@
         "version": "FiNALE",
         "release_date": "2019-05-24T01:00:00+00:00",
         "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "5c61e09f-1b4c-4265-9356-13d148cc6f70",
+        "difficulty": "master",
+        "level": "12",
+        "internal_level": 12.1,
+        "version": "FiNALE",
+        "release_date": "2019-05-24T01:00:00+00:00",
+        "notes_designer": "緑風 犬三郎",
         "has_chart_data": true
       },
       {
@@ -5968,16 +5968,6 @@
     "gamerch_id": "533956",
     "charts": [
       {
-        "id": "1d19e5ea-cf05-47e6-b655-d41d7c041b9f",
-        "difficulty": "master",
-        "level": "12",
-        "internal_level": 12.5,
-        "version": "maimai PLUS",
-        "release_date": "2013-03-14T01:00:00+00:00",
-        "notes_designer": "mai-Star",
-        "has_chart_data": true
-      },
-      {
         "id": "d7cf3c69-06a1-4c4e-9b60-8baa4087810c",
         "difficulty": "expert",
         "level": "12+",
@@ -6006,6 +5996,16 @@
         "release_date": "2013-03-14T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "1d19e5ea-cf05-47e6-b655-d41d7c041b9f",
+        "difficulty": "master",
+        "level": "12",
+        "internal_level": 12.5,
+        "version": "maimai PLUS",
+        "release_date": "2013-03-14T01:00:00+00:00",
+        "notes_designer": "mai-Star",
+        "has_chart_data": true
       },
       {
         "id": "0aca831f-9713-4748-bd66-18e3f29240af",
@@ -6508,16 +6508,6 @@
         "has_chart_data": true
       },
       {
-        "id": "e244d742-a3e0-406e-8f69-e7e39b91f0ff",
-        "difficulty": "expert",
-        "level": "10",
-        "internal_level": 10.2,
-        "version": "maimai",
-        "release_date": "2012-07-11T01:00:00+00:00",
-        "notes_designer": "譜面-100号",
-        "has_chart_data": true
-      },
-      {
         "id": "f53581c7-4c38-4c82-907d-bf4ccce86f4b",
         "difficulty": "master",
         "level": "12",
@@ -6525,6 +6515,16 @@
         "version": "maimai",
         "release_date": "2012-07-11T01:00:00+00:00",
         "notes_designer": "ニャイン",
+        "has_chart_data": true
+      },
+      {
+        "id": "e244d742-a3e0-406e-8f69-e7e39b91f0ff",
+        "difficulty": "expert",
+        "level": "10",
+        "internal_level": 10.2,
+        "version": "maimai",
+        "release_date": "2012-07-11T01:00:00+00:00",
+        "notes_designer": "譜面-100号",
         "has_chart_data": true
       },
       {
@@ -7639,20 +7639,20 @@
     "gamerch_id": "533462",
     "charts": [
       {
-        "id": "f3462289-1e71-429d-bbf7-34edf493617c",
-        "difficulty": "basic",
-        "level": "4",
-        "internal_level": 4,
+        "id": "00974bd8-fc9a-4e57-9639-6e07d3b82e23",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.8,
         "version": "MiLK PLUS",
         "release_date": "2018-09-04T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "00974bd8-fc9a-4e57-9639-6e07d3b82e23",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.8,
+        "id": "f3462289-1e71-429d-bbf7-34edf493617c",
+        "difficulty": "basic",
+        "level": "4",
+        "internal_level": 4,
         "version": "MiLK PLUS",
         "release_date": "2018-09-04T01:00:00+00:00",
         "notes_designer": null,
@@ -8793,20 +8793,20 @@
     "gamerch_id": "534277",
     "charts": [
       {
-        "id": "b38c0d2f-5eba-45db-81a3-58d1f1696f3c",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "4c743596-bcd3-44ec-9b82-459b5dced403",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.4,
         "version": "MURASAKi",
         "release_date": "2017-02-21T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "4c743596-bcd3-44ec-9b82-459b5dced403",
-        "difficulty": "advanced",
-        "level": "9",
-        "internal_level": 9.4,
+        "id": "b38c0d2f-5eba-45db-81a3-58d1f1696f3c",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "MURASAKi",
         "release_date": "2017-02-21T01:00:00+00:00",
         "notes_designer": null,
@@ -9880,16 +9880,6 @@
         "has_chart_data": false
       },
       {
-        "id": "bb44b95f-2fe0-4e76-94ef-20727e11fd39",
-        "difficulty": "basic",
-        "level": "3",
-        "internal_level": 3,
-        "version": "PRiSM PLUS",
-        "release_date": "2025-07-04T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": false
-      },
-      {
         "id": "dc8ccdc4-1fe3-44a2-834e-eb7491ead51a",
         "difficulty": "master",
         "level": "13",
@@ -9898,6 +9888,16 @@
         "release_date": "2025-07-04T01:00:00+00:00",
         "notes_designer": "Luxizhel",
         "has_chart_data": true
+      },
+      {
+        "id": "bb44b95f-2fe0-4e76-94ef-20727e11fd39",
+        "difficulty": "basic",
+        "level": "3",
+        "internal_level": 3,
+        "version": "PRiSM PLUS",
+        "release_date": "2025-07-04T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": false
       },
       {
         "id": "5f2a3292-a236-4d8c-9f1f-1b8545235b73",
@@ -10108,20 +10108,20 @@
     "gamerch_id": "533843",
     "charts": [
       {
-        "id": "887597ce-1da1-4acb-ba34-24efa4558a6f",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "8875d385-279c-4f9a-80a6-de7eeb41971f",
+        "difficulty": "advanced",
+        "level": "7",
+        "internal_level": 7.5,
         "version": "でらっくす PLUS",
         "release_date": "2020-02-07T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "8875d385-279c-4f9a-80a6-de7eeb41971f",
-        "difficulty": "advanced",
-        "level": "7",
-        "internal_level": 7.5,
+        "id": "887597ce-1da1-4acb-ba34-24efa4558a6f",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "でらっくす PLUS",
         "release_date": "2020-02-07T01:00:00+00:00",
         "notes_designer": null,
@@ -10917,16 +10917,6 @@
     "gamerch_id": "533492",
     "charts": [
       {
-        "id": "f0d42a6f-f31b-4a26-b04c-10ef5088afd5",
-        "difficulty": "master",
-        "level": "12",
-        "internal_level": 12.5,
-        "version": "MiLK",
-        "release_date": "2018-04-17T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
-      },
-      {
         "id": "0fcf7619-b784-4bba-a70f-a8223560c4d0",
         "difficulty": "expert",
         "level": "10",
@@ -10934,6 +10924,16 @@
         "version": "MiLK",
         "release_date": "2018-04-17T01:00:00+00:00",
         "notes_designer": "ミストルティン",
+        "has_chart_data": true
+      },
+      {
+        "id": "f0d42a6f-f31b-4a26-b04c-10ef5088afd5",
+        "difficulty": "master",
+        "level": "12",
+        "internal_level": 12.5,
+        "version": "MiLK",
+        "release_date": "2018-04-17T01:00:00+00:00",
+        "notes_designer": "サファ太",
         "has_chart_data": true
       },
       {
@@ -11479,20 +11479,20 @@
     "gamerch_id": "533834",
     "charts": [
       {
-        "id": "9f1dcfe6-5a99-4f79-b53f-fb233574fbdd",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "7cfd517e-70f9-45fb-a8b1-c109d08b1114",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.3,
         "version": "PiNK",
         "release_date": "2016-04-21T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "7cfd517e-70f9-45fb-a8b1-c109d08b1114",
-        "difficulty": "advanced",
-        "level": "9",
-        "internal_level": 9.3,
+        "id": "9f1dcfe6-5a99-4f79-b53f-fb233574fbdd",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "PiNK",
         "release_date": "2016-04-21T01:00:00+00:00",
         "notes_designer": null,
@@ -14278,6 +14278,16 @@
     "gamerch_id": "994142",
     "charts": [
       {
+        "id": "156e808d-3b6d-4081-a7e2-760b0bba22aa",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.2,
+        "version": "CiRCLE PLUS",
+        "release_date": "2026-07-02T01:00:00+00:00",
+        "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
         "id": "c1957257-1af6-4274-a6ed-76a8087cdaaf",
         "difficulty": "expert",
         "level": "11",
@@ -14306,16 +14316,6 @@
         "release_date": "2026-07-02T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
-      },
-      {
-        "id": "156e808d-3b6d-4081-a7e2-760b0bba22aa",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.2,
-        "version": "CiRCLE PLUS",
-        "release_date": "2026-07-02T01:00:00+00:00",
-        "notes_designer": "はっぴー",
-        "has_chart_data": true
       }
     ]
   },
@@ -15186,8 +15186,8 @@
       {
         "id": "f16dee80-6619-436c-87bd-9c15d3f0f61b",
         "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "PiNK",
         "release_date": "2015-12-09T01:00:00+00:00",
         "notes_designer": null,
@@ -17136,8 +17136,8 @@
       {
         "id": "b49841c8-3863-4a8b-9089-fd47461bc5db",
         "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "ORANGE",
         "release_date": "2014-10-29T01:00:00+00:00",
         "notes_designer": null,
@@ -17819,16 +17819,6 @@
     "gamerch_id": "987747",
     "charts": [
       {
-        "id": "9adac251-e620-407b-b008-64adb190e513",
-        "difficulty": "basic",
-        "level": "3",
-        "internal_level": 3,
-        "version": "CiRCLE PLUS",
-        "release_date": "2026-05-29T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": false
-      },
-      {
         "id": "d36cc403-2447-4ad9-a8ee-1a8956015221",
         "difficulty": "remaster",
         "level": "13",
@@ -17837,6 +17827,16 @@
         "release_date": "2026-05-29T01:00:00+00:00",
         "notes_designer": "カマボコ君",
         "has_chart_data": true
+      },
+      {
+        "id": "9adac251-e620-407b-b008-64adb190e513",
+        "difficulty": "basic",
+        "level": "3",
+        "internal_level": 3,
+        "version": "CiRCLE PLUS",
+        "release_date": "2026-05-29T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": false
       },
       {
         "id": "bd415321-fe8b-4a23-af79-0a3acccce981",
@@ -18158,6 +18158,16 @@
     "gamerch_id": "1036362",
     "charts": [
       {
+        "id": "1923a519-8a25-47f6-aa23-a86f3ac0b416",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.2,
+        "version": "MAGiCAL",
+        "release_date": "2026-11-27T01:00:00+00:00",
+        "notes_designer": "けんけん法師",
+        "has_chart_data": true
+      },
+      {
         "id": "978058ba-55a8-4d12-83a8-1004d9d12198",
         "difficulty": "basic",
         "level": "3",
@@ -18185,16 +18195,6 @@
         "version": "MAGiCAL",
         "release_date": "2026-11-27T01:00:00+00:00",
         "notes_designer": "はっぴー",
-        "has_chart_data": false
-      },
-      {
-        "id": "1923a519-8a25-47f6-aa23-a86f3ac0b416",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.2,
-        "version": "MAGiCAL",
-        "release_date": "2026-11-27T01:00:00+00:00",
-        "notes_designer": "けんけん法師",
         "has_chart_data": false
       }
     ]
@@ -18403,20 +18403,20 @@
     "gamerch_id": "533807",
     "charts": [
       {
-        "id": "8a02a882-2292-4a9c-bff9-62f5c7289733",
-        "difficulty": "basic",
-        "level": "4",
-        "internal_level": 4,
+        "id": "2efa002c-397b-4fa7-81cc-0a0c331424d3",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.8,
         "version": "でらっくす",
         "release_date": "2019-11-01T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "2efa002c-397b-4fa7-81cc-0a0c331424d3",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.8,
+        "id": "8a02a882-2292-4a9c-bff9-62f5c7289733",
+        "difficulty": "basic",
+        "level": "4",
+        "internal_level": 4,
         "version": "でらっくす",
         "release_date": "2019-11-01T01:00:00+00:00",
         "notes_designer": null,
@@ -18544,16 +18544,6 @@
     "gamerch_id": "534334",
     "charts": [
       {
-        "id": "3aad3744-4c43-496d-823f-b0e3f7d1e5f8",
-        "difficulty": "expert",
-        "level": "10",
-        "internal_level": 10,
-        "version": "GreeN",
-        "release_date": "2013-08-07T01:00:00+00:00",
-        "notes_designer": "ニャイン",
-        "has_chart_data": false
-      },
-      {
         "id": "3126c598-4655-4b1a-9d69-0e2d09697c90",
         "difficulty": "remaster",
         "level": "12+",
@@ -18562,6 +18552,16 @@
         "release_date": "2016-11-03T01:00:00+00:00",
         "notes_designer": "rioN",
         "has_chart_data": true
+      },
+      {
+        "id": "3aad3744-4c43-496d-823f-b0e3f7d1e5f8",
+        "difficulty": "expert",
+        "level": "10",
+        "internal_level": 10,
+        "version": "GreeN",
+        "release_date": "2013-08-07T01:00:00+00:00",
+        "notes_designer": "ニャイン",
+        "has_chart_data": false
       },
       {
         "id": "b2c1d7f5-8ac3-43bf-a074-be8535b29e28",
@@ -19044,16 +19044,6 @@
         "has_chart_data": false
       },
       {
-        "id": "2128d84a-75f9-4365-a688-26b507a528ee",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.8,
-        "version": "Splash",
-        "release_date": "2021-03-04T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": false
-      },
-      {
         "id": "b170f9e8-651c-4625-afbc-996e9584436f",
         "difficulty": "master",
         "level": "13",
@@ -19062,6 +19052,16 @@
         "release_date": "2021-03-04T01:00:00+00:00",
         "notes_designer": "すきやき奉行",
         "has_chart_data": true
+      },
+      {
+        "id": "2128d84a-75f9-4365-a688-26b507a528ee",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.8,
+        "version": "Splash",
+        "release_date": "2021-03-04T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": false
       },
       {
         "id": "2d45df53-27dd-4c9b-96e9-312242fac9bf",
@@ -19175,16 +19175,6 @@
     "gamerch_id": "533809",
     "charts": [
       {
-        "id": "8a384df3-2c64-47c6-a1f6-88498be47548",
-        "difficulty": "remaster",
-        "level": "13+",
-        "internal_level": 13.7,
-        "version": "GreeN",
-        "release_date": "2020-10-23T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
-      },
-      {
         "id": "99b24959-2e12-4c38-9318-002fb6cb3f6d",
         "difficulty": "advanced",
         "level": "7",
@@ -19192,6 +19182,16 @@
         "version": "GreeN",
         "release_date": "2013-09-19T01:00:00+00:00",
         "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "8a384df3-2c64-47c6-a1f6-88498be47548",
+        "difficulty": "remaster",
+        "level": "13+",
+        "internal_level": 13.7,
+        "version": "GreeN",
+        "release_date": "2020-10-23T01:00:00+00:00",
+        "notes_designer": "サファ太",
         "has_chart_data": true
       },
       {
@@ -23054,6 +23054,16 @@
     "gamerch_id": "910346",
     "charts": [
       {
+        "id": "1dad52bb-d775-4226-bb27-73d829dc8fac",
+        "difficulty": "expert",
+        "level": "12+",
+        "internal_level": 12.8,
+        "version": "PRiSM PLUS",
+        "release_date": "2025-03-13T01:00:00+00:00",
+        "notes_designer": "サファ太",
+        "has_chart_data": true
+      },
+      {
         "id": "da5f691b-f006-4c4c-8eaf-fb40f03df081",
         "difficulty": "advanced",
         "level": "9",
@@ -23072,16 +23082,6 @@
         "release_date": "2025-03-13T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
-      },
-      {
-        "id": "1dad52bb-d775-4226-bb27-73d829dc8fac",
-        "difficulty": "expert",
-        "level": "12+",
-        "internal_level": 12.8,
-        "version": "PRiSM PLUS",
-        "release_date": "2025-03-13T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
       },
       {
         "id": "2ac0773e-f731-43de-a266-246da6829d17",
@@ -23262,16 +23262,6 @@
         "has_chart_data": false
       },
       {
-        "id": "159773f7-7fea-4d7f-94ea-882e28d73019",
-        "difficulty": "master",
-        "level": "13+",
-        "internal_level": 13.7,
-        "version": "BUDDiES",
-        "release_date": "2023-10-06T01:00:00+00:00",
-        "notes_designer": "鳩ホルダー",
-        "has_chart_data": true
-      },
-      {
         "id": "6cdb992d-09a4-40a9-b0df-cb5e7c6eac90",
         "difficulty": "advanced",
         "level": "7+",
@@ -23280,6 +23270,16 @@
         "release_date": "2023-10-06T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "159773f7-7fea-4d7f-94ea-882e28d73019",
+        "difficulty": "master",
+        "level": "13+",
+        "internal_level": 13.7,
+        "version": "BUDDiES",
+        "release_date": "2023-10-06T01:00:00+00:00",
+        "notes_designer": "鳩ホルダー",
+        "has_chart_data": true
       },
       {
         "id": "a735a23b-02b5-4b78-b825-48f79507dd7c",
@@ -24178,6 +24178,16 @@
         "has_chart_data": true
       },
       {
+        "id": "48806383-cf7e-4d7f-87ad-66be5cda3b39",
+        "difficulty": "remaster",
+        "level": "15",
+        "internal_level": 15,
+        "version": "FiNALE",
+        "release_date": "2019-05-10T01:00:00+00:00",
+        "notes_designer": "PANDORA PARADOXXX",
+        "has_chart_data": true
+      },
+      {
         "id": "61397387-16bc-459b-a1bd-6501bffa2117",
         "difficulty": "basic",
         "level": "7+",
@@ -24195,16 +24205,6 @@
         "version": "FiNALE",
         "release_date": "2019-05-10T01:00:00+00:00",
         "notes_designer": "PANDORA BOXXX",
-        "has_chart_data": true
-      },
-      {
-        "id": "48806383-cf7e-4d7f-87ad-66be5cda3b39",
-        "difficulty": "remaster",
-        "level": "15",
-        "internal_level": 15,
-        "version": "FiNALE",
-        "release_date": "2019-05-10T01:00:00+00:00",
-        "notes_designer": "PANDORA PARADOXXX",
         "has_chart_data": true
       },
       {
@@ -24235,16 +24235,6 @@
         "has_chart_data": true
       },
       {
-        "id": "0b4c8d1a-6734-4740-b49b-d065daed51ac",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
-        "version": "MURASAKi",
-        "release_date": "2017-05-23T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "44da19e9-09ee-4caf-bbd7-8f0be7f5aa92",
         "difficulty": "remaster",
         "level": "14",
@@ -24252,6 +24242,16 @@
         "version": "MURASAKi",
         "release_date": "2018-06-21T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "0b4c8d1a-6734-4740-b49b-d065daed51ac",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
+        "version": "MURASAKi",
+        "release_date": "2017-05-23T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -25198,16 +25198,6 @@
         "has_chart_data": false
       },
       {
-        "id": "9e7664e8-2645-4e02-b2f6-12abe2f1d288",
-        "difficulty": "master",
-        "level": "14",
-        "internal_level": 14.4,
-        "version": "FESTiVAL",
-        "release_date": "2022-11-18T01:00:00+00:00",
-        "notes_designer": "じゃこレモン",
-        "has_chart_data": true
-      },
-      {
         "id": "7d8e2e73-869b-45a4-a6a3-41bb15c337fd",
         "difficulty": "expert",
         "level": "12+",
@@ -25226,6 +25216,16 @@
         "release_date": "2022-11-18T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "9e7664e8-2645-4e02-b2f6-12abe2f1d288",
+        "difficulty": "master",
+        "level": "14",
+        "internal_level": 14.4,
+        "version": "FESTiVAL",
+        "release_date": "2022-11-18T01:00:00+00:00",
+        "notes_designer": "じゃこレモン",
+        "has_chart_data": true
       }
     ]
   },
@@ -25480,16 +25480,6 @@
         "has_chart_data": false
       },
       {
-        "id": "7fe73a1e-2f48-48b8-be35-41b9364a21a8",
-        "difficulty": "master",
-        "level": "14",
-        "internal_level": 14.4,
-        "version": "BUDDiES",
-        "release_date": "2023-09-14T01:00:00+00:00",
-        "notes_designer": "じゃこレモン",
-        "has_chart_data": true
-      },
-      {
         "id": "16c50e84-053e-4cf2-9709-00c97763841b",
         "difficulty": "expert",
         "level": "12+",
@@ -25497,6 +25487,16 @@
         "version": "BUDDiES",
         "release_date": "2023-09-14T01:00:00+00:00",
         "notes_designer": "鳩ホルダー",
+        "has_chart_data": true
+      },
+      {
+        "id": "7fe73a1e-2f48-48b8-be35-41b9364a21a8",
+        "difficulty": "master",
+        "level": "14",
+        "internal_level": 14.4,
+        "version": "BUDDiES",
+        "release_date": "2023-09-14T01:00:00+00:00",
+        "notes_designer": "じゃこレモン",
         "has_chart_data": true
       },
       {
@@ -26618,6 +26618,16 @@
     "gamerch_id": "931796",
     "charts": [
       {
+        "id": "ee394ae1-a2a2-4701-a4bf-963c0217aef0",
+        "difficulty": "expert",
+        "level": "12",
+        "internal_level": 12.5,
+        "version": "PRiSM PLUS",
+        "release_date": "2025-07-13T01:00:00+00:00",
+        "notes_designer": "きょむりん & Luxizhel",
+        "has_chart_data": true
+      },
+      {
         "id": "3480ce04-0470-4c94-8365-e5bb9d608597",
         "difficulty": "basic",
         "level": "4",
@@ -26635,16 +26645,6 @@
         "version": "PRiSM PLUS",
         "release_date": "2025-07-13T01:00:00+00:00",
         "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
-        "id": "ee394ae1-a2a2-4701-a4bf-963c0217aef0",
-        "difficulty": "expert",
-        "level": "12",
-        "internal_level": 12.5,
-        "version": "PRiSM PLUS",
-        "release_date": "2025-07-13T01:00:00+00:00",
-        "notes_designer": "きょむりん & Luxizhel",
         "has_chart_data": true
       },
       {
@@ -27004,16 +27004,6 @@
     "gamerch_id": "534497",
     "charts": [
       {
-        "id": "de85d3ab-1353-4b41-921d-6e0dd66420f0",
-        "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.7,
-        "version": "MiLK",
-        "release_date": "2017-12-14T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "8ae616d3-4efe-451f-94ce-a4012c674da5",
         "difficulty": "expert",
         "level": "10+",
@@ -27038,6 +27028,16 @@
         "difficulty": "basic",
         "level": "5",
         "internal_level": 5,
+        "version": "MiLK",
+        "release_date": "2017-12-14T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "de85d3ab-1353-4b41-921d-6e0dd66420f0",
+        "difficulty": "advanced",
+        "level": "8+",
+        "internal_level": 8.7,
         "version": "MiLK",
         "release_date": "2017-12-14T01:00:00+00:00",
         "notes_designer": null,
@@ -27625,16 +27625,6 @@
     "gamerch_id": "533924",
     "charts": [
       {
-        "id": "eb321208-9ff9-4a00-a1e4-2425c442a0ef",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.5,
-        "version": "Splash PLUS",
-        "release_date": "2021-04-16T01:00:00+00:00",
-        "notes_designer": "はっぴー",
-        "has_chart_data": true
-      },
-      {
         "id": "7313caa2-55c4-4f9e-b466-57ba20ce408f",
         "difficulty": "basic",
         "level": "3",
@@ -27653,6 +27643,16 @@
         "release_date": "2021-04-16T01:00:00+00:00",
         "notes_designer": "はっぴー",
         "has_chart_data": false
+      },
+      {
+        "id": "eb321208-9ff9-4a00-a1e4-2425c442a0ef",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.5,
+        "version": "Splash PLUS",
+        "release_date": "2021-04-16T01:00:00+00:00",
+        "notes_designer": "はっぴー",
+        "has_chart_data": true
       },
       {
         "id": "eb9f5b81-8a17-4179-a1b2-b982a3f64851",
@@ -28011,20 +28011,20 @@
     "gamerch_id": "533536",
     "charts": [
       {
-        "id": "9c4d9ffc-cd76-4200-9804-2308a89e9f74",
-        "difficulty": "basic",
-        "level": "4",
-        "internal_level": 4,
+        "id": "37c882f8-ea68-4ee7-a19b-fc1737351a1c",
+        "difficulty": "advanced",
+        "level": "8",
+        "internal_level": 8.5,
         "version": "ORANGE",
         "release_date": "2014-11-26T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "37c882f8-ea68-4ee7-a19b-fc1737351a1c",
-        "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.5,
+        "id": "9c4d9ffc-cd76-4200-9804-2308a89e9f74",
+        "difficulty": "basic",
+        "level": "4",
+        "internal_level": 4,
         "version": "ORANGE",
         "release_date": "2014-11-26T01:00:00+00:00",
         "notes_designer": null,
@@ -28863,20 +28863,20 @@
     "gamerch_id": "533561",
     "charts": [
       {
-        "id": "0a2ad848-8a43-4fb8-b762-3b1eab798853",
-        "difficulty": "basic",
-        "level": "6",
-        "internal_level": 6,
+        "id": "1b479725-7db6-4d9b-8033-b65e1d42e1e4",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.5,
         "version": "MiLK PLUS",
         "release_date": "2018-12-04T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "1b479725-7db6-4d9b-8033-b65e1d42e1e4",
-        "difficulty": "advanced",
-        "level": "9",
-        "internal_level": 9.5,
+        "id": "0a2ad848-8a43-4fb8-b762-3b1eab798853",
+        "difficulty": "basic",
+        "level": "6",
+        "internal_level": 6,
         "version": "MiLK PLUS",
         "release_date": "2018-12-04T01:00:00+00:00",
         "notes_designer": null,
@@ -29316,16 +29316,6 @@
         "has_chart_data": true
       },
       {
-        "id": "e5cddde6-e13a-465e-93e6-85ac5aa53a31",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
-        "version": "MiLK",
-        "release_date": "2017-12-26T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "bdb90eff-f4f1-4c02-9ea0-2bbc100f9cce",
         "difficulty": "expert",
         "level": "11+",
@@ -29333,6 +29323,16 @@
         "version": "MiLK",
         "release_date": "2017-12-26T01:00:00+00:00",
         "notes_designer": "某S氏",
+        "has_chart_data": true
+      },
+      {
+        "id": "e5cddde6-e13a-465e-93e6-85ac5aa53a31",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
+        "version": "MiLK",
+        "release_date": "2017-12-26T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -29353,30 +29353,10 @@
     "gamerch_id": "533609",
     "charts": [
       {
-        "id": "d1706d0e-30cd-4bef-91de-3251143c955f",
-        "difficulty": "basic",
-        "level": "4",
-        "internal_level": 4,
-        "version": "MiLK",
-        "release_date": "2018-04-17T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "354104b4-befa-47cc-9db4-ff580378e0dc",
         "difficulty": "expert",
         "level": "11+",
         "internal_level": 11.8,
-        "version": "MiLK",
-        "release_date": "2018-04-17T01:00:00+00:00",
-        "notes_designer": "はっぴー",
-        "has_chart_data": true
-      },
-      {
-        "id": "766ce58c-1712-4541-adbf-4807508b050e",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.3,
         "version": "MiLK",
         "release_date": "2018-04-17T01:00:00+00:00",
         "notes_designer": "はっぴー",
@@ -29390,6 +29370,26 @@
         "version": "MiLK",
         "release_date": "2022-08-19T01:00:00+00:00",
         "notes_designer": "Jack",
+        "has_chart_data": true
+      },
+      {
+        "id": "d1706d0e-30cd-4bef-91de-3251143c955f",
+        "difficulty": "basic",
+        "level": "4",
+        "internal_level": 4,
+        "version": "MiLK",
+        "release_date": "2018-04-17T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "766ce58c-1712-4541-adbf-4807508b050e",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.3,
+        "version": "MiLK",
+        "release_date": "2018-04-17T01:00:00+00:00",
+        "notes_designer": "はっぴー",
         "has_chart_data": true
       },
       {
@@ -29880,20 +29880,20 @@
     "gamerch_id": "533666",
     "charts": [
       {
-        "id": "b94b70ac-e3c8-4fd3-ac43-a2b3ad29d426",
-        "difficulty": "basic",
-        "level": "3",
-        "internal_level": 3,
+        "id": "f1269c1b-d791-4ca1-863a-1fd8653e6311",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.8,
         "version": "MURASAKi",
         "release_date": "2017-05-11T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "f1269c1b-d791-4ca1-863a-1fd8653e6311",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.8,
+        "id": "b94b70ac-e3c8-4fd3-ac43-a2b3ad29d426",
+        "difficulty": "basic",
+        "level": "3",
+        "internal_level": 3,
         "version": "MURASAKi",
         "release_date": "2017-05-11T01:00:00+00:00",
         "notes_designer": null,
@@ -30182,6 +30182,16 @@
         "has_chart_data": false
       },
       {
+        "id": "0f06215f-6ad0-4ff7-ad86-ce63b5ea74b5",
+        "difficulty": "remaster",
+        "level": "13",
+        "internal_level": 13.3,
+        "version": "でらっくす",
+        "release_date": "2023-11-24T01:00:00+00:00",
+        "notes_designer": "Jack",
+        "has_chart_data": true
+      },
+      {
         "id": "9c0d1ca7-31d4-400c-b9f1-6c1e8d72820b",
         "difficulty": "basic",
         "level": "3",
@@ -30199,16 +30209,6 @@
         "version": "でらっくす",
         "release_date": "2019-07-11T01:00:00+00:00",
         "notes_designer": "華火職人",
-        "has_chart_data": false
-      },
-      {
-        "id": "0f06215f-6ad0-4ff7-ad86-ce63b5ea74b5",
-        "difficulty": "remaster",
-        "level": "13",
-        "internal_level": 13.3,
-        "version": "でらっくす",
-        "release_date": "2023-11-24T01:00:00+00:00",
-        "notes_designer": "Jack",
         "has_chart_data": true
       },
       {
@@ -31323,16 +31323,6 @@
         "has_chart_data": false
       },
       {
-        "id": "9947befe-c59a-4886-902e-b6b304e999e7",
-        "difficulty": "remaster",
-        "level": "14",
-        "internal_level": 14.2,
-        "version": "GreeN",
-        "release_date": "2020-11-05T01:00:00+00:00",
-        "notes_designer": "チャン@DP皆伝",
-        "has_chart_data": true
-      },
-      {
         "id": "cf8e9478-e28b-4222-8009-c2308729c322",
         "difficulty": "master",
         "level": "14",
@@ -31340,6 +31330,16 @@
         "version": "GreeN",
         "release_date": "2013-10-24T01:00:00+00:00",
         "notes_designer": "譜面-100号とはっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "9947befe-c59a-4886-902e-b6b304e999e7",
+        "difficulty": "remaster",
+        "level": "14",
+        "internal_level": 14.2,
+        "version": "GreeN",
+        "release_date": "2020-11-05T01:00:00+00:00",
+        "notes_designer": "チャン@DP皆伝",
         "has_chart_data": true
       },
       {
@@ -32255,16 +32255,6 @@
     "gamerch_id": "533604",
     "charts": [
       {
-        "id": "2f9b4434-8543-4803-af53-ffbab5c1a8a1",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
-        "version": "FiNALE",
-        "release_date": "2019-05-10T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "cc207b8a-53b9-4e44-9efd-cf6482898947",
         "difficulty": "remaster",
         "level": "14+",
@@ -32272,6 +32262,16 @@
         "version": "FiNALE",
         "release_date": "2019-05-10T01:00:00+00:00",
         "notes_designer": "-ZONE- SaFaRi",
+        "has_chart_data": true
+      },
+      {
+        "id": "2f9b4434-8543-4803-af53-ffbab5c1a8a1",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
+        "version": "FiNALE",
+        "release_date": "2019-05-10T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -33010,20 +33010,20 @@
     "gamerch_id": "534000",
     "charts": [
       {
-        "id": "144d9108-23d1-4e81-8935-dbd7b17e0dee",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "a528f240-2945-4227-ad47-8c14221f8af9",
+        "difficulty": "advanced",
+        "level": "8+",
+        "internal_level": 8.8,
         "version": "UNiVERSE",
         "release_date": "2022-02-10T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "a528f240-2945-4227-ad47-8c14221f8af9",
-        "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.8,
+        "id": "144d9108-23d1-4e81-8935-dbd7b17e0dee",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "UNiVERSE",
         "release_date": "2022-02-10T01:00:00+00:00",
         "notes_designer": null,
@@ -35994,6 +35994,16 @@
         "has_chart_data": false
       },
       {
+        "id": "94e2c615-59f0-4f44-86e7-77368265a4cc",
+        "difficulty": "remaster",
+        "level": "14",
+        "internal_level": 14,
+        "version": "PiNK",
+        "release_date": "2020-11-05T01:00:00+00:00",
+        "notes_designer": "譜面-100号",
+        "has_chart_data": true
+      },
+      {
         "id": "c792986b-40ef-4dca-b781-0a24cbb14ebd",
         "difficulty": "advanced",
         "level": "7",
@@ -36012,16 +36022,6 @@
         "release_date": "2015-12-09T01:00:00+00:00",
         "notes_designer": "Revo@LC",
         "has_chart_data": false
-      },
-      {
-        "id": "94e2c615-59f0-4f44-86e7-77368265a4cc",
-        "difficulty": "remaster",
-        "level": "14",
-        "internal_level": 14,
-        "version": "PiNK",
-        "release_date": "2020-11-05T01:00:00+00:00",
-        "notes_designer": "譜面-100号",
-        "has_chart_data": true
       },
       {
         "id": "c047921a-39a4-4f5c-b587-6066e157ae80",
@@ -36374,6 +36374,16 @@
         "has_chart_data": false
       },
       {
+        "id": "99d71fc7-f0d5-400b-9c29-e7739e36d6e1",
+        "difficulty": "basic",
+        "level": "3",
+        "internal_level": 3,
+        "version": "でらっくす",
+        "release_date": "2019-07-26T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
         "id": "50302ea0-79e6-4415-a7e3-f6abdc567a44",
         "difficulty": "advanced",
         "level": "6",
@@ -36391,16 +36401,6 @@
         "version": "でらっくす",
         "release_date": "2019-07-26T01:00:00+00:00",
         "notes_designer": "Moon Strix",
-        "has_chart_data": true
-      },
-      {
-        "id": "99d71fc7-f0d5-400b-9c29-e7739e36d6e1",
-        "difficulty": "basic",
-        "level": "3",
-        "internal_level": 3,
-        "version": "でらっくす",
-        "release_date": "2019-07-26T01:00:00+00:00",
-        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -37214,20 +37214,20 @@
         "has_chart_data": true
       },
       {
-        "id": "fe039b39-5c15-4866-a004-66b58e5a6a2c",
-        "difficulty": "basic",
-        "level": "4",
-        "internal_level": 4,
+        "id": "fb0f9e9d-0636-42cc-98cd-b34c87787986",
+        "difficulty": "advanced",
+        "level": "7",
+        "internal_level": 7.5,
         "version": "UNiVERSE",
         "release_date": "2021-09-22T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "fb0f9e9d-0636-42cc-98cd-b34c87787986",
-        "difficulty": "advanced",
-        "level": "7",
-        "internal_level": 7.5,
+        "id": "fe039b39-5c15-4866-a004-66b58e5a6a2c",
+        "difficulty": "basic",
+        "level": "4",
+        "internal_level": 4,
         "version": "UNiVERSE",
         "release_date": "2021-09-22T01:00:00+00:00",
         "notes_designer": null,
@@ -37484,16 +37484,6 @@
         "has_chart_data": true
       },
       {
-        "id": "1587a63e-8d9b-472f-9bcc-0140a7afc420",
-        "difficulty": "master",
-        "level": "12+",
-        "internal_level": 12.9,
-        "version": "でらっくす",
-        "release_date": "2019-07-19T01:00:00+00:00",
-        "notes_designer": "すきやき奉行",
-        "has_chart_data": true
-      },
-      {
         "id": "949bfa3b-af33-4822-8928-af53535caa0e",
         "difficulty": "advanced",
         "level": "7+",
@@ -37501,6 +37491,16 @@
         "version": "でらっくす",
         "release_date": "2019-07-19T01:00:00+00:00",
         "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "1587a63e-8d9b-472f-9bcc-0140a7afc420",
+        "difficulty": "master",
+        "level": "12+",
+        "internal_level": 12.9,
+        "version": "でらっくす",
+        "release_date": "2019-07-19T01:00:00+00:00",
+        "notes_designer": "すきやき奉行",
         "has_chart_data": true
       },
       {
@@ -37554,20 +37554,20 @@
         "has_chart_data": false
       },
       {
-        "id": "b71c84f4-2bfb-44a0-9871-a9491e6c972c",
-        "difficulty": "basic",
-        "level": "4",
-        "internal_level": 4,
+        "id": "720815b3-03c7-45c0-afb2-6db66a7c08ef",
+        "difficulty": "advanced",
+        "level": "7",
+        "internal_level": 7.5,
         "version": "PRiSM",
         "release_date": "2025-02-07T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "720815b3-03c7-45c0-afb2-6db66a7c08ef",
-        "difficulty": "advanced",
-        "level": "7",
-        "internal_level": 7.5,
+        "id": "b71c84f4-2bfb-44a0-9871-a9491e6c972c",
+        "difficulty": "basic",
+        "level": "4",
+        "internal_level": 4,
         "version": "PRiSM",
         "release_date": "2025-02-07T01:00:00+00:00",
         "notes_designer": null,
@@ -38754,16 +38754,6 @@
         "has_chart_data": true
       },
       {
-        "id": "66bb6747-a5e4-4821-a9d9-f6fc82b300cd",
-        "difficulty": "expert",
-        "level": "12+",
-        "internal_level": 12.8,
-        "version": "FESTiVAL",
-        "release_date": "2022-12-02T01:00:00+00:00",
-        "notes_designer": "翠楼屋",
-        "has_chart_data": true
-      },
-      {
         "id": "277500bc-c1d7-4512-ac0b-b1af957b98c1",
         "difficulty": "basic",
         "level": "5",
@@ -38772,6 +38762,16 @@
         "release_date": "2022-12-02T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "66bb6747-a5e4-4821-a9d9-f6fc82b300cd",
+        "difficulty": "expert",
+        "level": "12+",
+        "internal_level": 12.8,
+        "version": "FESTiVAL",
+        "release_date": "2022-12-02T01:00:00+00:00",
+        "notes_designer": "翠楼屋",
+        "has_chart_data": true
       },
       {
         "id": "2569ffe9-b1b5-484c-97b8-f0a07c6a565c",
@@ -38964,16 +38964,6 @@
         "has_chart_data": true
       },
       {
-        "id": "cb642bbf-5b13-46cc-b8e8-e2ba95292e08",
-        "difficulty": "expert",
-        "level": "12+",
-        "internal_level": 12.7,
-        "version": "MiLK",
-        "release_date": "2018-04-24T01:00:00+00:00",
-        "notes_designer": "はっぴー",
-        "has_chart_data": true
-      },
-      {
         "id": "29567dbc-b26f-4518-8588-15023b384fc6",
         "difficulty": "master",
         "level": "14",
@@ -38981,6 +38971,16 @@
         "version": "MiLK",
         "release_date": "2018-04-24T01:00:00+00:00",
         "notes_designer": "小鳥遊さん",
+        "has_chart_data": true
+      },
+      {
+        "id": "cb642bbf-5b13-46cc-b8e8-e2ba95292e08",
+        "difficulty": "expert",
+        "level": "12+",
+        "internal_level": 12.7,
+        "version": "MiLK",
+        "release_date": "2018-04-24T01:00:00+00:00",
+        "notes_designer": "はっぴー",
         "has_chart_data": true
       },
       {
@@ -39984,16 +39984,6 @@
         "has_chart_data": false
       },
       {
-        "id": "0955db1d-0c63-4c56-922b-f36b10f528e5",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.8,
-        "version": "FiNALE",
-        "release_date": "2019-03-22T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "492c722e-d8cc-4c11-a531-0289456c03ff",
         "difficulty": "master",
         "level": "13",
@@ -40001,6 +39991,16 @@
         "version": "FiNALE",
         "release_date": "2019-03-22T01:00:00+00:00",
         "notes_designer": "玉子豆腐",
+        "has_chart_data": true
+      },
+      {
+        "id": "0955db1d-0c63-4c56-922b-f36b10f528e5",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.8,
+        "version": "FiNALE",
+        "release_date": "2019-03-22T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -40734,20 +40734,20 @@
         "has_chart_data": true
       },
       {
-        "id": "8814fe56-7a03-4ef8-b751-bfd55b8c2ef9",
-        "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.1,
+        "id": "13ec8be5-e20e-45e0-819b-d8ea7d343a81",
+        "difficulty": "basic",
+        "level": "6",
+        "internal_level": 6,
         "version": "MURASAKi",
         "release_date": "2017-03-09T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "13ec8be5-e20e-45e0-819b-d8ea7d343a81",
-        "difficulty": "basic",
-        "level": "6",
-        "internal_level": 6,
+        "id": "8814fe56-7a03-4ef8-b751-bfd55b8c2ef9",
+        "difficulty": "advanced",
+        "level": "8",
+        "internal_level": 8.1,
         "version": "MURASAKi",
         "release_date": "2017-03-09T01:00:00+00:00",
         "notes_designer": null,
@@ -41956,8 +41956,8 @@
       {
         "id": "d9baaca9-2d21-4f63-9404-09927eb7e9ca",
         "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "MiLK PLUS",
         "release_date": "2018-10-02T01:00:00+00:00",
         "notes_designer": null,
@@ -44064,16 +44064,6 @@
         "has_chart_data": true
       },
       {
-        "id": "88f09345-5685-4798-bc09-87c66db9a2f8",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.6,
-        "version": "GreeN",
-        "release_date": "2014-01-09T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "52848a6b-31c1-4aa3-84a2-ae4de99d78f0",
         "difficulty": "expert",
         "level": "11",
@@ -44081,6 +44071,16 @@
         "version": "GreeN",
         "release_date": "2014-01-09T01:00:00+00:00",
         "notes_designer": "mai-Star",
+        "has_chart_data": true
+      },
+      {
+        "id": "88f09345-5685-4798-bc09-87c66db9a2f8",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.6,
+        "version": "GreeN",
+        "release_date": "2014-01-09T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -44104,16 +44104,6 @@
         "has_chart_data": true
       },
       {
-        "id": "5a96864a-bc06-4e32-903d-1b5251e83aeb",
-        "difficulty": "basic",
-        "level": "6",
-        "internal_level": 6,
-        "version": "PiNK PLUS",
-        "release_date": "2016-09-22T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "e77aeb3b-2b3f-46cc-94a0-d0388fbc41da",
         "difficulty": "expert",
         "level": "11",
@@ -44121,6 +44111,16 @@
         "version": "PiNK PLUS",
         "release_date": "2016-09-22T01:00:00+00:00",
         "notes_designer": "Revo@LC",
+        "has_chart_data": true
+      },
+      {
+        "id": "5a96864a-bc06-4e32-903d-1b5251e83aeb",
+        "difficulty": "basic",
+        "level": "6",
+        "internal_level": 6,
+        "version": "PiNK PLUS",
+        "release_date": "2016-09-22T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -44604,20 +44604,20 @@
         "has_chart_data": false
       },
       {
-        "id": "a3ba205d-6606-445a-9b43-441cdfbe77c1",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "70ff8375-d391-4866-983b-a423b84226a4",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.7,
         "version": "でらっくす PLUS",
         "release_date": "2020-02-20T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "70ff8375-d391-4866-983b-a423b84226a4",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.7,
+        "id": "a3ba205d-6606-445a-9b43-441cdfbe77c1",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "でらっくす PLUS",
         "release_date": "2020-02-20T01:00:00+00:00",
         "notes_designer": null,
@@ -45034,16 +45034,6 @@
         "has_chart_data": false
       },
       {
-        "id": "8c94a5d3-8855-43f7-9c9e-af3736b7d24b",
-        "difficulty": "master",
-        "level": "14+",
-        "internal_level": 14.8,
-        "version": "UNiVERSE PLUS",
-        "release_date": "2022-06-24T01:00:00+00:00",
-        "notes_designer": "譜面-100号",
-        "has_chart_data": true
-      },
-      {
         "id": "e00f8b94-6fba-4e83-b841-7639d674a2a8",
         "difficulty": "expert",
         "level": "13",
@@ -45051,6 +45041,16 @@
         "version": "UNiVERSE PLUS",
         "release_date": "2022-06-24T01:00:00+00:00",
         "notes_designer": "Jack",
+        "has_chart_data": true
+      },
+      {
+        "id": "8c94a5d3-8855-43f7-9c9e-af3736b7d24b",
+        "difficulty": "master",
+        "level": "14+",
+        "internal_level": 14.8,
+        "version": "UNiVERSE PLUS",
+        "release_date": "2022-06-24T01:00:00+00:00",
+        "notes_designer": "譜面-100号",
         "has_chart_data": true
       },
       {
@@ -45616,8 +45616,8 @@
       {
         "id": "64a26be7-3535-41b8-a059-6bd505847809",
         "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "MURASAKi PLUS",
         "release_date": "2017-10-03T01:00:00+00:00",
         "notes_designer": null,
@@ -45704,16 +45704,6 @@
         "has_chart_data": false
       },
       {
-        "id": "9141df54-117b-40c7-8ed4-27aa3fa34900",
-        "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
-        "version": "ORANGE PLUS",
-        "release_date": "2015-09-17T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": false
-      },
-      {
         "id": "85006df8-072b-4d03-90ad-1661f99f057c",
         "difficulty": "master",
         "level": "13+",
@@ -45722,6 +45712,16 @@
         "release_date": "2015-09-17T01:00:00+00:00",
         "notes_designer": "はっぴー",
         "has_chart_data": true
+      },
+      {
+        "id": "9141df54-117b-40c7-8ed4-27aa3fa34900",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.3,
+        "version": "ORANGE PLUS",
+        "release_date": "2015-09-17T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": false
       },
       {
         "id": "2f62a3ae-82e4-402a-bdd9-699c4e5c4ba5",
@@ -45994,16 +45994,6 @@
         "has_chart_data": false
       },
       {
-        "id": "d525e91b-facf-4a28-86a7-da007e18f983",
-        "difficulty": "expert",
-        "level": "10+",
-        "internal_level": 10.7,
-        "version": "CiRCLE PLUS",
-        "release_date": "2026-03-19T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
-      },
-      {
         "id": "c61edd06-63f2-48f1-9192-069725785a8d",
         "difficulty": "master",
         "level": "13",
@@ -46011,6 +46001,16 @@
         "version": "CiRCLE PLUS",
         "release_date": "2026-03-19T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "d525e91b-facf-4a28-86a7-da007e18f983",
+        "difficulty": "expert",
+        "level": "10+",
+        "internal_level": 10.7,
+        "version": "CiRCLE PLUS",
+        "release_date": "2026-03-19T01:00:00+00:00",
+        "notes_designer": "サファ太",
         "has_chart_data": true
       },
       {
@@ -46034,16 +46034,6 @@
         "has_chart_data": false
       },
       {
-        "id": "02f1cd5c-b7b1-4421-b8d1-0455fba8cb21",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.4,
-        "version": "CiRCLE PLUS",
-        "release_date": "2026-06-26T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
-      },
-      {
         "id": "71711431-ea9e-4790-a8e5-2d8d67138fdd",
         "difficulty": "advanced",
         "level": "7+",
@@ -46052,6 +46042,16 @@
         "release_date": "2026-06-26T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "02f1cd5c-b7b1-4421-b8d1-0455fba8cb21",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.4,
+        "version": "CiRCLE PLUS",
+        "release_date": "2026-06-26T01:00:00+00:00",
+        "notes_designer": "サファ太",
+        "has_chart_data": true
       },
       {
         "id": "8e9aaf49-641a-4e92-918f-efa67903c2db",
@@ -46114,16 +46114,6 @@
         "has_chart_data": false
       },
       {
-        "id": "9dbe595a-45d8-4b0d-8acd-910eb23c08e2",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.6,
-        "version": "MiLK",
-        "release_date": "2018-02-06T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "3b295475-aa21-4c39-81fd-cf96938a6ee4",
         "difficulty": "master",
         "level": "13+",
@@ -46131,6 +46121,16 @@
         "version": "MiLK",
         "release_date": "2018-02-06T01:00:00+00:00",
         "notes_designer": "Jack",
+        "has_chart_data": true
+      },
+      {
+        "id": "9dbe595a-45d8-4b0d-8acd-910eb23c08e2",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.6,
+        "version": "MiLK",
+        "release_date": "2018-02-06T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -47824,16 +47824,6 @@
         "has_chart_data": true
       },
       {
-        "id": "7625100f-1837-4218-b509-fa634e64fd30",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.2,
-        "version": "でらっくす PLUS",
-        "release_date": "2020-03-06T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
-      },
-      {
         "id": "702593e7-69f8-4bd9-9774-e182e2f31204",
         "difficulty": "basic",
         "level": "5",
@@ -47852,6 +47842,16 @@
         "release_date": "2020-03-06T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "7625100f-1837-4218-b509-fa634e64fd30",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.2,
+        "version": "でらっくす PLUS",
+        "release_date": "2020-03-06T01:00:00+00:00",
+        "notes_designer": "サファ太",
+        "has_chart_data": true
       },
       {
         "id": "fe53497c-a4cc-4c39-91ff-1e01ccc3087e",
@@ -47994,16 +47994,6 @@
         "has_chart_data": true
       },
       {
-        "id": "96ec9955-26e6-44ca-9127-802b6adf7cac",
-        "difficulty": "master",
-        "level": "13+",
-        "internal_level": 13.6,
-        "version": "BUDDiES PLUS",
-        "release_date": "2024-05-24T01:00:00+00:00",
-        "notes_designer": "はっぴー",
-        "has_chart_data": true
-      },
-      {
         "id": "d6f83bab-7442-4d77-8e4a-aa3fe4206c64",
         "difficulty": "expert",
         "level": "11",
@@ -48012,6 +48002,16 @@
         "release_date": "2024-05-24T01:00:00+00:00",
         "notes_designer": "Luxizhel",
         "has_chart_data": false
+      },
+      {
+        "id": "96ec9955-26e6-44ca-9127-802b6adf7cac",
+        "difficulty": "master",
+        "level": "13+",
+        "internal_level": 13.6,
+        "version": "BUDDiES PLUS",
+        "release_date": "2024-05-24T01:00:00+00:00",
+        "notes_designer": "はっぴー",
+        "has_chart_data": true
       },
       {
         "id": "9f46c35c-de0c-40c0-9dba-b5fb63261301",
@@ -49101,7 +49101,7 @@
         "version": "UNiVERSE",
         "release_date": "2022-01-28T01:00:00+00:00",
         "notes_designer": "シチミヘルツ",
-        "has_chart_data": false
+        "has_chart_data": true
       },
       {
         "id": "00403113-aa0f-41c4-b2dc-143fa40c9c0b",
@@ -49274,6 +49274,16 @@
         "has_chart_data": false
       },
       {
+        "id": "98a2365e-3797-4722-ab64-8013ba271a03",
+        "difficulty": "remaster",
+        "level": "13",
+        "internal_level": 13.2,
+        "version": "PRiSM PLUS",
+        "release_date": "2025-03-13T01:00:00+00:00",
+        "notes_designer": "シチミヘルツ",
+        "has_chart_data": true
+      },
+      {
         "id": "ce7323cb-3693-468e-a3dc-bbd9b7283cd0",
         "difficulty": "expert",
         "level": "9+",
@@ -49301,16 +49311,6 @@
         "version": "PRiSM PLUS",
         "release_date": "2025-03-13T01:00:00+00:00",
         "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
-        "id": "98a2365e-3797-4722-ab64-8013ba271a03",
-        "difficulty": "remaster",
-        "level": "13",
-        "internal_level": 13.2,
-        "version": "PRiSM PLUS",
-        "release_date": "2025-03-13T01:00:00+00:00",
-        "notes_designer": "シチミヘルツ",
         "has_chart_data": true
       },
       {
@@ -49864,20 +49864,20 @@
         "has_chart_data": true
       },
       {
-        "id": "d8ded8a8-b179-4d0c-838c-9e9b39221e84",
-        "difficulty": "advanced",
-        "level": "7",
-        "internal_level": 7.3,
+        "id": "ca762baa-ff1d-4ad4-9f93-d0bf4954ff3d",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "MiLK",
         "release_date": "2018-06-05T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "ca762baa-ff1d-4ad4-9f93-d0bf4954ff3d",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "d8ded8a8-b179-4d0c-838c-9e9b39221e84",
+        "difficulty": "advanced",
+        "level": "7",
+        "internal_level": 7.3,
         "version": "MiLK",
         "release_date": "2018-06-05T01:00:00+00:00",
         "notes_designer": null,
@@ -50034,6 +50034,16 @@
         "has_chart_data": true
       },
       {
+        "id": "be342459-eb4e-4e0c-ab8e-ad06aa8e5b61",
+        "difficulty": "expert",
+        "level": "10+",
+        "internal_level": 10.6,
+        "version": "でらっくす PLUS",
+        "release_date": "2020-03-19T01:00:00+00:00",
+        "notes_designer": "サファ太",
+        "has_chart_data": true
+      },
+      {
         "id": "14f57116-a9a3-4b3c-86b6-24f88df25968",
         "difficulty": "advanced",
         "level": "7+",
@@ -50052,16 +50062,6 @@
         "release_date": "2020-03-19T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
-      },
-      {
-        "id": "be342459-eb4e-4e0c-ab8e-ad06aa8e5b61",
-        "difficulty": "expert",
-        "level": "10+",
-        "internal_level": 10.6,
-        "version": "でらっくす PLUS",
-        "release_date": "2020-03-19T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
       },
       {
         "id": "eb93390e-49f6-421e-86c6-6cddd7c888cc",
@@ -50284,16 +50284,6 @@
         "has_chart_data": false
       },
       {
-        "id": "69f17c05-e233-4bda-8262-e3026b457ad0",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.2,
-        "version": "Splash",
-        "release_date": "2021-03-04T01:00:00+00:00",
-        "notes_designer": "ぴちネコ",
-        "has_chart_data": true
-      },
-      {
         "id": "848b7e9c-1895-4b44-b9e1-fb03a4a07818",
         "difficulty": "expert",
         "level": "10",
@@ -50322,6 +50312,16 @@
         "release_date": "2021-03-04T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "69f17c05-e233-4bda-8262-e3026b457ad0",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.2,
+        "version": "Splash",
+        "release_date": "2021-03-04T01:00:00+00:00",
+        "notes_designer": "ぴちネコ",
+        "has_chart_data": true
       },
       {
         "id": "1487dcf8-5b93-41d6-a86a-91a0e0c52dac",
@@ -50454,16 +50454,6 @@
         "has_chart_data": true
       },
       {
-        "id": "07d9e724-0338-4933-8316-ecd506fd1b69",
-        "difficulty": "master",
-        "level": "13+",
-        "internal_level": 13.8,
-        "version": "CiRCLE PLUS",
-        "release_date": "2026-08-04T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
-      },
-      {
         "id": "d2b16d5a-f7ae-45c4-b06a-f79094524229",
         "difficulty": "expert",
         "level": "10",
@@ -50471,6 +50461,16 @@
         "version": "CiRCLE PLUS",
         "release_date": "2026-08-04T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "07d9e724-0338-4933-8316-ecd506fd1b69",
+        "difficulty": "master",
+        "level": "13+",
+        "internal_level": 13.8,
+        "version": "CiRCLE PLUS",
+        "release_date": "2026-08-04T01:00:00+00:00",
+        "notes_designer": "サファ太",
         "has_chart_data": true
       },
       {
@@ -50844,16 +50844,6 @@
         "has_chart_data": true
       },
       {
-        "id": "d2535b81-8592-45a3-8c05-e508f8434e6c",
-        "difficulty": "master",
-        "level": "13+",
-        "internal_level": 13.9,
-        "version": "UNiVERSE",
-        "release_date": "2021-11-12T01:00:00+00:00",
-        "notes_designer": "翠楼屋",
-        "has_chart_data": true
-      },
-      {
         "id": "91fa08b9-e9f2-4591-918a-25cc34e2351c",
         "difficulty": "basic",
         "level": "3",
@@ -50861,6 +50851,16 @@
         "version": "UNiVERSE",
         "release_date": "2021-11-12T01:00:00+00:00",
         "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "d2535b81-8592-45a3-8c05-e508f8434e6c",
+        "difficulty": "master",
+        "level": "13+",
+        "internal_level": 13.9,
+        "version": "UNiVERSE",
+        "release_date": "2021-11-12T01:00:00+00:00",
+        "notes_designer": "翠楼屋",
         "has_chart_data": true
       },
       {
@@ -50894,16 +50894,6 @@
         "has_chart_data": true
       },
       {
-        "id": "5c6f29e8-8fcf-48a8-be3b-8175bfdff9d2",
-        "difficulty": "advanced",
-        "level": "9",
-        "internal_level": 9.3,
-        "version": "maimai",
-        "release_date": "2012-07-11T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "fc4a7c82-1679-4dc7-ad5d-0edb37ba6e18",
         "difficulty": "basic",
         "level": "6",
@@ -50931,6 +50921,16 @@
         "version": "maimai",
         "release_date": "2012-07-11T01:00:00+00:00",
         "notes_designer": "譜面-100号",
+        "has_chart_data": true
+      },
+      {
+        "id": "5c6f29e8-8fcf-48a8-be3b-8175bfdff9d2",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.3,
+        "version": "maimai",
+        "release_date": "2012-07-11T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -51264,16 +51264,6 @@
         "has_chart_data": true
       },
       {
-        "id": "72f99be3-34e8-4f99-b230-2cbfca3d3f60",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
-        "version": "MiLK",
-        "release_date": "2018-02-20T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "60101f51-0aca-4867-88a2-0948505b5f54",
         "difficulty": "expert",
         "level": "10+",
@@ -51281,6 +51271,16 @@
         "version": "MiLK",
         "release_date": "2018-02-20T01:00:00+00:00",
         "notes_designer": "某S氏",
+        "has_chart_data": true
+      },
+      {
+        "id": "72f99be3-34e8-4f99-b230-2cbfca3d3f60",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
+        "version": "MiLK",
+        "release_date": "2018-02-20T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -51411,7 +51411,7 @@
         "version": "UNiVERSE PLUS",
         "release_date": "2022-03-24T01:00:00+00:00",
         "notes_designer": "シチミヘルツ",
-        "has_chart_data": false
+        "has_chart_data": true
       },
       {
         "id": "f2476069-544f-4a1d-ad53-ccca351c653b",
@@ -51536,8 +51536,8 @@
       {
         "id": "a541e65c-d643-4bd6-bf3f-fbbb00531d5b",
         "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "GreeN",
         "release_date": "2013-07-11T01:00:00+00:00",
         "notes_designer": null,
@@ -52904,6 +52904,16 @@
         "has_chart_data": true
       },
       {
+        "id": "96aaa090-4758-4d7b-9bcd-d1fce3d11f38",
+        "difficulty": "remaster",
+        "level": "13",
+        "internal_level": 13.3,
+        "version": "BUDDiES PLUS",
+        "release_date": "2024-03-21T01:00:00+00:00",
+        "notes_designer": "Luxizhel & Jack",
+        "has_chart_data": true
+      },
+      {
         "id": "4669e0ba-c841-4d2b-90a1-b1e9e34d8fe5",
         "difficulty": "advanced",
         "level": "7",
@@ -52921,16 +52931,6 @@
         "version": "BUDDiES PLUS",
         "release_date": "2024-03-21T01:00:00+00:00",
         "notes_designer": "緑風 犬三郎",
-        "has_chart_data": true
-      },
-      {
-        "id": "96aaa090-4758-4d7b-9bcd-d1fce3d11f38",
-        "difficulty": "remaster",
-        "level": "13",
-        "internal_level": 13.3,
-        "version": "BUDDiES PLUS",
-        "release_date": "2024-03-21T01:00:00+00:00",
-        "notes_designer": "Luxizhel & Jack",
         "has_chart_data": true
       },
       {
@@ -53274,16 +53274,6 @@
         "has_chart_data": true
       },
       {
-        "id": "cd688249-c35e-48dc-b1eb-f1efb0562e56",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.2,
-        "version": "UNiVERSE",
-        "release_date": "2022-02-25T01:00:00+00:00",
-        "notes_designer": "隅田川星人",
-        "has_chart_data": true
-      },
-      {
         "id": "ff94d1e2-6501-4ad2-8159-2ee80f79e67d",
         "difficulty": "advanced",
         "level": "6",
@@ -53302,6 +53292,16 @@
         "release_date": "2022-02-25T01:00:00+00:00",
         "notes_designer": "翠楼屋",
         "has_chart_data": false
+      },
+      {
+        "id": "cd688249-c35e-48dc-b1eb-f1efb0562e56",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.2,
+        "version": "UNiVERSE",
+        "release_date": "2022-02-25T01:00:00+00:00",
+        "notes_designer": "隅田川星人",
+        "has_chart_data": true
       },
       {
         "id": "c5e44131-999d-4659-bf34-cdcdb6f74887",
@@ -53434,16 +53434,6 @@
         "has_chart_data": false
       },
       {
-        "id": "648b3554-3896-4591-8be7-fa1f2b60fa85",
-        "difficulty": "master",
-        "level": "13+",
-        "internal_level": 13.7,
-        "version": "MAGiCAL",
-        "release_date": "2026-11-27T01:00:00+00:00",
-        "notes_designer": "サファ太",
-        "has_chart_data": true
-      },
-      {
         "id": "49707497-8714-45e4-bdde-e5d3dd5ecf2b",
         "difficulty": "expert",
         "level": "11+",
@@ -53452,6 +53442,16 @@
         "release_date": "2026-11-27T01:00:00+00:00",
         "notes_designer": "Jack",
         "has_chart_data": false
+      },
+      {
+        "id": "648b3554-3896-4591-8be7-fa1f2b60fa85",
+        "difficulty": "master",
+        "level": "13+",
+        "internal_level": 13.7,
+        "version": "MAGiCAL",
+        "release_date": "2026-11-27T01:00:00+00:00",
+        "notes_designer": "サファ太",
+        "has_chart_data": true
       },
       {
         "id": "ecd1a6fa-673c-4f43-8e8e-014a504efd9b",
@@ -53764,16 +53764,6 @@
         "has_chart_data": true
       },
       {
-        "id": "8675be93-f23d-498c-8a96-c50933288690",
-        "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.3,
-        "version": "FiNALE",
-        "release_date": "2018-12-13T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "201c114a-3862-4b8a-a5cb-d989702c238d",
         "difficulty": "master",
         "level": "12+",
@@ -53781,6 +53771,16 @@
         "version": "FiNALE",
         "release_date": "2018-12-13T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "8675be93-f23d-498c-8a96-c50933288690",
+        "difficulty": "advanced",
+        "level": "8",
+        "internal_level": 8.3,
+        "version": "FiNALE",
+        "release_date": "2018-12-13T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -53854,16 +53854,6 @@
         "has_chart_data": false
       },
       {
-        "id": "9759e689-001c-4210-99b8-9e79356bd26a",
-        "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.7,
-        "version": "FiNALE",
-        "release_date": "2018-12-13T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "e3ba807a-572c-4734-8747-e69d0e43e61a",
         "difficulty": "expert",
         "level": "10+",
@@ -53871,6 +53861,16 @@
         "version": "FiNALE",
         "release_date": "2018-12-13T01:00:00+00:00",
         "notes_designer": "サファ太",
+        "has_chart_data": true
+      },
+      {
+        "id": "9759e689-001c-4210-99b8-9e79356bd26a",
+        "difficulty": "advanced",
+        "level": "8+",
+        "internal_level": 8.7,
+        "version": "FiNALE",
+        "release_date": "2018-12-13T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -54026,8 +54026,8 @@
       {
         "id": "7b76dae9-27a9-4758-8257-a335dc8ab22f",
         "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "maimai PLUS",
         "release_date": "2012-12-13T01:00:00+00:00",
         "notes_designer": null,
@@ -54174,16 +54174,6 @@
         "has_chart_data": true
       },
       {
-        "id": "b67fb942-c1b1-4944-b084-046b5394f051",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13,
-        "version": "FESTiVAL",
-        "release_date": "2022-10-07T01:00:00+00:00",
-        "notes_designer": "翠楼屋",
-        "has_chart_data": true
-      },
-      {
         "id": "6e214108-fef0-43af-94ea-5c71e8b8b31d",
         "difficulty": "expert",
         "level": "9+",
@@ -54191,6 +54181,16 @@
         "version": "FESTiVAL",
         "release_date": "2022-10-07T01:00:00+00:00",
         "notes_designer": "アマリリス",
+        "has_chart_data": true
+      },
+      {
+        "id": "b67fb942-c1b1-4944-b084-046b5394f051",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13,
+        "version": "FESTiVAL",
+        "release_date": "2022-10-07T01:00:00+00:00",
+        "notes_designer": "翠楼屋",
         "has_chart_data": true
       },
       {
@@ -54224,16 +54224,6 @@
         "has_chart_data": true
       },
       {
-        "id": "2e0b375c-6b4a-481d-8cd4-30840f8d081b",
-        "difficulty": "master",
-        "level": "14",
-        "internal_level": 14.1,
-        "version": "Splash",
-        "release_date": "2021-02-19T01:00:00+00:00",
-        "notes_designer": "Jack",
-        "has_chart_data": true
-      },
-      {
         "id": "931f41ca-7245-485f-9365-7edc09386cb0",
         "difficulty": "advanced",
         "level": "7+",
@@ -54252,6 +54242,16 @@
         "release_date": "2021-02-19T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "2e0b375c-6b4a-481d-8cd4-30840f8d081b",
+        "difficulty": "master",
+        "level": "14",
+        "internal_level": 14.1,
+        "version": "Splash",
+        "release_date": "2021-02-19T01:00:00+00:00",
+        "notes_designer": "Jack",
+        "has_chart_data": true
       },
       {
         "id": "34e7e53a-f826-45b7-a6a9-6b33e8a66507",
@@ -54634,6 +54634,16 @@
         "has_chart_data": true
       },
       {
+        "id": "973a6075-5ad9-4e19-9fd2-910c3365f1f7",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.3,
+        "version": "MiLK",
+        "release_date": "2018-02-06T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
         "id": "123796bf-523b-458c-b707-a4f3bdb2786c",
         "difficulty": "master",
         "level": "13+",
@@ -54641,16 +54651,6 @@
         "version": "MiLK",
         "release_date": "2018-02-06T01:00:00+00:00",
         "notes_designer": "ぴちネコ",
-        "has_chart_data": true
-      },
-      {
-        "id": "973a6075-5ad9-4e19-9fd2-910c3365f1f7",
-        "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
-        "version": "MiLK",
-        "release_date": "2018-02-06T01:00:00+00:00",
-        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -56204,16 +56204,6 @@
         "has_chart_data": false
       },
       {
-        "id": "e21e2403-be42-41ec-b83b-6e88d7983bd8",
-        "difficulty": "expert",
-        "level": "10+",
-        "internal_level": 10.9,
-        "version": "PiNK",
-        "release_date": "2016-01-21T01:00:00+00:00",
-        "notes_designer": "ぴちネコ",
-        "has_chart_data": true
-      },
-      {
         "id": "b2b1157a-f4a4-4917-b13c-288468742eb1",
         "difficulty": "basic",
         "level": "6",
@@ -56221,6 +56211,16 @@
         "version": "PiNK",
         "release_date": "2016-01-21T01:00:00+00:00",
         "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "e21e2403-be42-41ec-b83b-6e88d7983bd8",
+        "difficulty": "expert",
+        "level": "10+",
+        "internal_level": 10.9,
+        "version": "PiNK",
+        "release_date": "2016-01-21T01:00:00+00:00",
+        "notes_designer": "ぴちネコ",
         "has_chart_data": true
       },
       {
@@ -56484,16 +56484,6 @@
         "has_chart_data": true
       },
       {
-        "id": "e33c5d81-aa61-4af7-b685-3e5bedd1ee9e",
-        "difficulty": "expert",
-        "level": "10",
-        "internal_level": 10,
-        "version": "FiNALE",
-        "release_date": "2019-04-26T01:00:00+00:00",
-        "notes_designer": "某S氏",
-        "has_chart_data": true
-      },
-      {
         "id": "79ef55d9-eaf1-41ba-9194-edab5a1f44b2",
         "difficulty": "basic",
         "level": "4",
@@ -56501,6 +56491,16 @@
         "version": "FiNALE",
         "release_date": "2019-04-26T01:00:00+00:00",
         "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "e33c5d81-aa61-4af7-b685-3e5bedd1ee9e",
+        "difficulty": "expert",
+        "level": "10",
+        "internal_level": 10,
+        "version": "FiNALE",
+        "release_date": "2019-04-26T01:00:00+00:00",
+        "notes_designer": "某S氏",
         "has_chart_data": true
       },
       {
@@ -57054,20 +57054,20 @@
         "has_chart_data": false
       },
       {
-        "id": "c1a8349c-f4f4-474a-94f2-86c64da97909",
-        "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
+        "id": "d59a2597-a9e8-4f85-ac31-27c62d1f3cac",
+        "difficulty": "basic",
+        "level": "5",
+        "internal_level": 5,
         "version": "GreeN",
         "release_date": "2013-09-05T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": true
       },
       {
-        "id": "d59a2597-a9e8-4f85-ac31-27c62d1f3cac",
-        "difficulty": "basic",
-        "level": "5",
-        "internal_level": 5,
+        "id": "c1a8349c-f4f4-474a-94f2-86c64da97909",
+        "difficulty": "advanced",
+        "level": "9",
+        "internal_level": 9.3,
         "version": "GreeN",
         "release_date": "2013-09-05T01:00:00+00:00",
         "notes_designer": null,
@@ -57134,16 +57134,6 @@
         "has_chart_data": true
       },
       {
-        "id": "ddbcf163-cd77-4225-ae2b-abb3eb1653ec",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.8,
-        "version": "PRiSM",
-        "release_date": "2024-11-22T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "588c6112-b277-4fe9-a542-0570355d146e",
         "difficulty": "master",
         "level": "13",
@@ -57152,6 +57142,16 @@
         "release_date": "2024-11-22T01:00:00+00:00",
         "notes_designer": "はっぴー",
         "has_chart_data": false
+      },
+      {
+        "id": "ddbcf163-cd77-4225-ae2b-abb3eb1653ec",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.8,
+        "version": "PRiSM",
+        "release_date": "2024-11-22T01:00:00+00:00",
+        "notes_designer": null,
+        "has_chart_data": true
       },
       {
         "id": "7b23066d-0ed5-4181-a2de-3285598c7603",
@@ -57904,6 +57904,16 @@
         "has_chart_data": true
       },
       {
+        "id": "245f6fb8-eb8b-4132-a1a0-20ce9c7368a9",
+        "difficulty": "expert",
+        "level": "13",
+        "internal_level": 13.5,
+        "version": "PRiSM",
+        "release_date": "2025-02-27T01:00:00+00:00",
+        "notes_designer": "Jack",
+        "has_chart_data": true
+      },
+      {
         "id": "f7666b86-c9f4-40f5-a510-1951c2961b41",
         "difficulty": "advanced",
         "level": "8+",
@@ -57922,16 +57932,6 @@
         "release_date": "2025-02-27T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
-      },
-      {
-        "id": "245f6fb8-eb8b-4132-a1a0-20ce9c7368a9",
-        "difficulty": "expert",
-        "level": "13",
-        "internal_level": 13.5,
-        "version": "PRiSM",
-        "release_date": "2025-02-27T01:00:00+00:00",
-        "notes_designer": "Jack",
-        "has_chart_data": true
       },
       {
         "id": "7866837d-5361-48b9-af94-799897a05cf8",
@@ -59806,8 +59806,8 @@
       {
         "id": "893f2cfb-66ae-4913-a907-938a103901e5",
         "difficulty": "advanced",
-        "level": "8+",
-        "internal_level": 8.6,
+        "level": "9",
+        "internal_level": 9.3,
         "version": "FiNALE",
         "release_date": "2019-04-26T01:00:00+00:00",
         "notes_designer": null,
@@ -60574,16 +60574,6 @@
         "has_chart_data": false
       },
       {
-        "id": "da90a8c9-28a1-490c-93e3-4a2d72a2d96c",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.1,
-        "version": "CiRCLE",
-        "release_date": "2025-09-18T01:00:00+00:00",
-        "notes_designer": "Jack",
-        "has_chart_data": true
-      },
-      {
         "id": "e94ea64f-c183-465f-842c-f15a64cd44bd",
         "difficulty": "advanced",
         "level": "7",
@@ -60592,6 +60582,16 @@
         "release_date": "2025-09-18T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "da90a8c9-28a1-490c-93e3-4a2d72a2d96c",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.1,
+        "version": "CiRCLE",
+        "release_date": "2025-09-18T01:00:00+00:00",
+        "notes_designer": "Jack",
+        "has_chart_data": true
       },
       {
         "id": "063f0be3-a0c9-4c7b-8aae-d4bc16dc6744",
@@ -62574,16 +62574,6 @@
         "has_chart_data": true
       },
       {
-        "id": "1112d9bd-bc97-4ce9-b7af-f8db5f2c25b4",
-        "difficulty": "master",
-        "level": "13+",
-        "internal_level": 13.7,
-        "version": "MiLK",
-        "release_date": "2018-05-08T01:00:00+00:00",
-        "notes_designer": "某S氏",
-        "has_chart_data": true
-      },
-      {
         "id": "2c78ed2e-2a90-4743-a004-275960d02e79",
         "difficulty": "expert",
         "level": "11+",
@@ -62591,6 +62581,16 @@
         "version": "MiLK",
         "release_date": "2018-05-08T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "1112d9bd-bc97-4ce9-b7af-f8db5f2c25b4",
+        "difficulty": "master",
+        "level": "13+",
+        "internal_level": 13.7,
+        "version": "MiLK",
+        "release_date": "2018-05-08T01:00:00+00:00",
+        "notes_designer": "某S氏",
         "has_chart_data": true
       },
       {
@@ -62694,16 +62694,6 @@
         "has_chart_data": false
       },
       {
-        "id": "7dca99af-7e89-49e3-8d72-2dd9ccb2d55b",
-        "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.2,
-        "version": "MURASAKi PLUS",
-        "release_date": "2017-11-21T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "549150e6-56b9-40f8-a68f-fd0b85f8ec27",
         "difficulty": "expert",
         "level": "11+",
@@ -62711,6 +62701,16 @@
         "version": "MURASAKi PLUS",
         "release_date": "2017-11-21T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "7dca99af-7e89-49e3-8d72-2dd9ccb2d55b",
+        "difficulty": "advanced",
+        "level": "8",
+        "internal_level": 8.2,
+        "version": "MURASAKi PLUS",
+        "release_date": "2017-11-21T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -63424,16 +63424,6 @@
         "has_chart_data": true
       },
       {
-        "id": "24473db8-a092-4392-a088-c629557c259a",
-        "difficulty": "master",
-        "level": "12+",
-        "internal_level": 12.8,
-        "version": "PRiSM PLUS",
-        "release_date": "2025-08-08T01:00:00+00:00",
-        "notes_designer": "はっぴー",
-        "has_chart_data": true
-      },
-      {
         "id": "05f207f7-56c7-44e5-baa6-c4f532eac8ba",
         "difficulty": "basic",
         "level": "3",
@@ -63442,6 +63432,16 @@
         "release_date": "2025-08-08T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "24473db8-a092-4392-a088-c629557c259a",
+        "difficulty": "master",
+        "level": "12+",
+        "internal_level": 12.8,
+        "version": "PRiSM PLUS",
+        "release_date": "2025-08-08T01:00:00+00:00",
+        "notes_designer": "はっぴー",
+        "has_chart_data": true
       },
       {
         "id": "a3ccf4e3-6e40-4a2d-8342-3d7aacf53d7c",
@@ -63504,16 +63504,6 @@
         "has_chart_data": true
       },
       {
-        "id": "fc5e74b5-dede-4fd0-82cd-8211430b0f55",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.6,
-        "version": "FiNALE",
-        "release_date": "2019-04-26T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "54413208-c1bf-4c39-8f9c-e53ad6fb0f85",
         "difficulty": "expert",
         "level": "11+",
@@ -63521,6 +63511,16 @@
         "version": "FiNALE",
         "release_date": "2019-04-26T01:00:00+00:00",
         "notes_designer": "Jack",
+        "has_chart_data": true
+      },
+      {
+        "id": "fc5e74b5-dede-4fd0-82cd-8211430b0f55",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.6,
+        "version": "FiNALE",
+        "release_date": "2019-04-26T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -64004,16 +64004,6 @@
         "has_chart_data": false
       },
       {
-        "id": "aac8865c-bffa-458d-8328-6c60c0309562",
-        "difficulty": "advanced",
-        "level": "7+",
-        "internal_level": 7.8,
-        "version": "FiNALE",
-        "release_date": "2019-01-25T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "ee3ae7d1-a2ad-4baf-874b-116ab7cd02c2",
         "difficulty": "basic",
         "level": "5",
@@ -64031,6 +64021,16 @@
         "version": "FiNALE",
         "release_date": "2019-01-25T01:00:00+00:00",
         "notes_designer": "サファ太",
+        "has_chart_data": true
+      },
+      {
+        "id": "aac8865c-bffa-458d-8328-6c60c0309562",
+        "difficulty": "advanced",
+        "level": "7+",
+        "internal_level": 7.8,
+        "version": "FiNALE",
+        "release_date": "2019-01-25T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -65604,16 +65604,6 @@
         "has_chart_data": false
       },
       {
-        "id": "a3dd9e7a-fde6-44c3-bd5d-b1344ecf6871",
-        "difficulty": "remaster",
-        "level": "13+",
-        "internal_level": 13.8,
-        "version": "でらっくす",
-        "release_date": "2022-08-26T01:00:00+00:00",
-        "notes_designer": "ロシアンブラック",
-        "has_chart_data": true
-      },
-      {
         "id": "678e53f7-9a17-4590-8560-cdc794462ea3",
         "difficulty": "basic",
         "level": "3",
@@ -65622,6 +65612,16 @@
         "release_date": "2019-07-11T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
+      },
+      {
+        "id": "a3dd9e7a-fde6-44c3-bd5d-b1344ecf6871",
+        "difficulty": "remaster",
+        "level": "13+",
+        "internal_level": 13.8,
+        "version": "でらっくす",
+        "release_date": "2022-08-26T01:00:00+00:00",
+        "notes_designer": "ロシアンブラック",
+        "has_chart_data": true
       },
       {
         "id": "4fd2cee9-1a99-408a-91cb-77d1e97f5881",
@@ -65904,16 +65904,6 @@
         "has_chart_data": false
       },
       {
-        "id": "aa114e1c-fbe7-402f-b559-684130f06db2",
-        "difficulty": "master",
-        "level": "13+",
-        "internal_level": 13.6,
-        "version": "MiLK PLUS",
-        "release_date": "2018-10-02T01:00:00+00:00",
-        "notes_designer": "はっぴー",
-        "has_chart_data": true
-      },
-      {
         "id": "4690bb8f-f8d9-4fbe-828d-170bc14b9b11",
         "difficulty": "basic",
         "level": "6",
@@ -65921,6 +65911,16 @@
         "version": "MiLK PLUS",
         "release_date": "2018-10-02T01:00:00+00:00",
         "notes_designer": null,
+        "has_chart_data": true
+      },
+      {
+        "id": "aa114e1c-fbe7-402f-b559-684130f06db2",
+        "difficulty": "master",
+        "level": "13+",
+        "internal_level": 13.6,
+        "version": "MiLK PLUS",
+        "release_date": "2018-10-02T01:00:00+00:00",
+        "notes_designer": "はっぴー",
         "has_chart_data": true
       },
       {
@@ -68223,16 +68223,6 @@
     "gamerch_id": "533620",
     "charts": [
       {
-        "id": "f68adab3-2c4e-4d16-98a2-ae9899ea1a0b",
-        "difficulty": "basic",
-        "level": "7",
-        "internal_level": 7,
-        "version": "MURASAKi",
-        "release_date": "2017-04-27T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "2b36d35c-4950-4382-8fc2-dcea4ca8404b",
         "difficulty": "expert",
         "level": "13",
@@ -68240,6 +68230,16 @@
         "version": "MURASAKi",
         "release_date": "2017-04-27T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "f68adab3-2c4e-4d16-98a2-ae9899ea1a0b",
+        "difficulty": "basic",
+        "level": "7",
+        "internal_level": 7,
+        "version": "MURASAKi",
+        "release_date": "2017-04-27T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -69941,6 +69941,16 @@
     "gamerch_id": "931193",
     "charts": [
       {
+        "id": "53468601-95b7-4aa8-a592-3ff31f9db2cf",
+        "difficulty": "expert",
+        "level": "13",
+        "internal_level": 13.1,
+        "version": "PRiSM PLUS",
+        "release_date": "2025-07-11T01:00:00+00:00",
+        "notes_designer": "Luxizhel",
+        "has_chart_data": true
+      },
+      {
         "id": "1f7c75b5-a281-448d-851b-f62fde40da82",
         "difficulty": "advanced",
         "level": "10",
@@ -69959,16 +69969,6 @@
         "release_date": "2025-07-11T01:00:00+00:00",
         "notes_designer": null,
         "has_chart_data": false
-      },
-      {
-        "id": "53468601-95b7-4aa8-a592-3ff31f9db2cf",
-        "difficulty": "expert",
-        "level": "13",
-        "internal_level": 13.1,
-        "version": "PRiSM PLUS",
-        "release_date": "2025-07-11T01:00:00+00:00",
-        "notes_designer": "Luxizhel",
-        "has_chart_data": true
       },
       {
         "id": "c8a2d69b-f212-4bd3-9831-94cccccc9948",
@@ -70035,16 +70035,6 @@
     "gamerch_id": "534462",
     "charts": [
       {
-        "id": "bcd72b2b-c3b8-4c6b-b146-242f8719801f",
-        "difficulty": "advanced",
-        "level": "8",
-        "internal_level": 8.3,
-        "version": "FiNALE",
-        "release_date": "2019-06-07T01:00:00+00:00",
-        "notes_designer": null,
-        "has_chart_data": true
-      },
-      {
         "id": "db87e2f1-523d-47f1-a2ea-5fa35892e73c",
         "difficulty": "basic",
         "level": "4",
@@ -70062,6 +70052,16 @@
         "version": "FiNALE",
         "release_date": "2019-06-07T01:00:00+00:00",
         "notes_designer": "はっぴー",
+        "has_chart_data": true
+      },
+      {
+        "id": "bcd72b2b-c3b8-4c6b-b146-242f8719801f",
+        "difficulty": "advanced",
+        "level": "8",
+        "internal_level": 8.3,
+        "version": "FiNALE",
+        "release_date": "2019-06-07T01:00:00+00:00",
+        "notes_designer": null,
         "has_chart_data": true
       },
       {
@@ -70337,16 +70337,6 @@
         "has_chart_data": false
       },
       {
-        "id": "93bad697-71c8-4451-b220-e14281a575cb",
-        "difficulty": "master",
-        "level": "13",
-        "internal_level": 13.4,
-        "version": "maimai PLUS",
-        "release_date": "2013-02-20T01:00:00+00:00",
-        "notes_designer": "譜面-100号",
-        "has_chart_data": true
-      },
-      {
         "id": "b83201e5-ca88-4385-a8d7-dfc18ba1383b",
         "difficulty": "advanced",
         "level": "9",
@@ -70361,6 +70351,16 @@
         "difficulty": "expert",
         "level": "13",
         "internal_level": 13,
+        "version": "maimai PLUS",
+        "release_date": "2013-02-20T01:00:00+00:00",
+        "notes_designer": "譜面-100号",
+        "has_chart_data": true
+      },
+      {
+        "id": "93bad697-71c8-4451-b220-e14281a575cb",
+        "difficulty": "master",
+        "level": "13",
+        "internal_level": 13.4,
         "version": "maimai PLUS",
         "release_date": "2013-02-20T01:00:00+00:00",
         "notes_designer": "譜面-100号",
