@@ -1,164 +1,34 @@
 [
   {
-    "songId": "ルミネイション",
-    "category": "maimai",
-    "title": "ルミネイション",
-    "artist": "Room97 feat.藍来いあ.",
-    "bpm": null,
-    "imageName": "24e82919005eb7ff493a1f5f910d7ab26822c166849f12b36482fae39f5e37f5.png",
+    "songId": "チェリーポップ",
+    "category": "niconico-vocaloid",
+    "title": "チェリーポップ",
+    "artist": "DECO*27",
+    "bpm": 192,
+    "imageName": "3c62496c37ca8b894bdf28fab15ce2bc3e3df0bbfa96b2b4da80d4fff92491b8.png",
     "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
+    "releaseDate": "2026-12-04",
     "isNew": true,
-    "isLocked": true,
+    "isLocked": false,
     "comment": null,
-    "slug": "wgson",
-    "internalImageId": "img_a-Ne_0F_1zjv",
+    "slug": "vgs0f",
+    "internalImageId": "img_GPi_Mn8bfy7R",
     "sheets": [
       {
         "type": "dx",
         "difficulty": "basic",
-        "level": "3",
-        "levelValue": 3,
+        "level": "4",
+        "levelValue": 4,
         "internalLevel": null,
-        "internalLevelValue": 3,
+        "internalLevelValue": 4,
         "noteDesigner": "-",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "advanced",
-        "level": "6",
-        "levelValue": 6,
-        "internalLevel": null,
-        "internalLevelValue": 6,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "expert",
-        "level": "11+",
-        "levelValue": 11.6,
-        "internalLevel": "11.9",
-        "internalLevelValue": 11.9,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "master",
-        "level": "13+",
-        "levelValue": 13.6,
-        "internalLevel": "13.7",
-        "internalLevelValue": 13.7,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      }
-    ],
-    "keyword": "ルミネイション"
-  },
-  {
-    "songId": "Flare",
-    "category": "maimai",
-    "title": "Flare",
-    "artist": "Aut0＆ILusMin feat.羊羊",
-    "bpm": null,
-    "imageName": "9fe4f01117c93b1e15b9c8f0b36d6cac47edd213bcf4e2ec7fae3f9d27c023a7.png",
-    "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
-    "isNew": true,
-    "isLocked": true,
-    "comment": null,
-    "slug": "flare-aut0ilusmin-nemne",
-    "internalImageId": "img_aulAfAfFXTcX",
-    "sheets": [
-      {
-        "type": "dx",
-        "difficulty": "basic",
-        "level": "3",
-        "levelValue": 3,
-        "internalLevel": null,
-        "internalLevelValue": 3,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 191,
+          "hold": 10,
+          "slide": 5,
+          "touch": 8,
+          "break": 6,
+          "total": 220
         },
         "regions": {
           "jp": true,
@@ -177,16 +47,16 @@
         "difficulty": "advanced",
         "level": "7+",
         "levelValue": 7.6,
-        "internalLevel": "7.8",
-        "internalLevelValue": 7.8,
+        "internalLevel": "7.7",
+        "internalLevelValue": 7.7,
         "noteDesigner": "-",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 315,
+          "hold": 12,
+          "slide": 5,
+          "touch": 15,
+          "break": 18,
+          "total": 365
         },
         "regions": {
           "jp": true,
@@ -203,538 +73,18 @@
       {
         "type": "dx",
         "difficulty": "expert",
-        "level": "10",
-        "levelValue": 10,
-        "internalLevel": "10.5",
-        "internalLevelValue": 10.5,
-        "noteDesigner": null,
+        "level": "10+",
+        "levelValue": 10.6,
+        "internalLevel": "10.8",
+        "internalLevelValue": 10.8,
+        "noteDesigner": "Luxizhel",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "master",
-        "level": "13+",
-        "levelValue": 13.6,
-        "internalLevel": "13.7",
-        "internalLevelValue": 13.7,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      }
-    ],
-    "keyword": "Flare"
-  },
-  {
-    "songId": "Asthenosphere",
-    "category": "maimai",
-    "title": "Asthenosphere",
-    "artist": "溝口ゆうま（Yuma.Mizo） feat. 大瀬良あい",
-    "bpm": null,
-    "imageName": "890d40c4ceabe2c4c87ea59c00e27c93ec4d59a96699181331ea59d28586f085.png",
-    "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
-    "isNew": true,
-    "isLocked": true,
-    "comment": null,
-    "slug": "asthenosphere-c8iqf",
-    "internalImageId": "img_2dA9Mbv9NVwG",
-    "sheets": [
-      {
-        "type": "dx",
-        "difficulty": "basic",
-        "level": "4",
-        "levelValue": 4,
-        "internalLevel": null,
-        "internalLevelValue": 4,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "advanced",
-        "level": "8",
-        "levelValue": 8,
-        "internalLevel": "8.0",
-        "internalLevelValue": 8,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "expert",
-        "level": "11+",
-        "levelValue": 11.6,
-        "internalLevel": "11.8",
-        "internalLevelValue": 11.8,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "master",
-        "level": "13+",
-        "levelValue": 13.6,
-        "internalLevel": "13.9",
-        "internalLevelValue": 13.9,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      }
-    ],
-    "keyword": "Asthenosphere"
-  },
-  {
-    "songId": "Unfollow",
-    "category": "maimai",
-    "title": "Unfollow",
-    "artist": "Maozon feat. MOMONADY",
-    "bpm": null,
-    "imageName": "fb4ae7f1dee19b4a8986efd50c1d1610c28e628e63f25a42143f1b07250712f4.png",
-    "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
-    "isNew": true,
-    "isLocked": true,
-    "comment": null,
-    "slug": "unfollow-maozon-bln2h",
-    "internalImageId": "img_1sQeoC30Erc-",
-    "sheets": [
-      {
-        "type": "dx",
-        "difficulty": "basic",
-        "level": "4",
-        "levelValue": 4,
-        "internalLevel": null,
-        "internalLevelValue": 4,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "advanced",
-        "level": "8",
-        "levelValue": 8,
-        "internalLevel": "8.0",
-        "internalLevelValue": 8,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "expert",
-        "level": "12",
-        "levelValue": 12,
-        "internalLevel": "12.0",
-        "internalLevelValue": 12,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "master",
-        "level": "14",
-        "levelValue": 14,
-        "internalLevel": "14.2",
-        "internalLevelValue": 14.2,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      }
-    ],
-    "keyword": "Unfollow"
-  },
-  {
-    "songId": "物語たる迄",
-    "category": "niconico-vocaloid",
-    "title": "物語たる迄",
-    "artist": "Mono. feat. るる",
-    "bpm": null,
-    "imageName": "ecc5b743ac68209b034f02ad6d62866c6dcf4a713b5fbd13623f24cef4a3732b.png",
-    "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
-    "isNew": true,
-    "isLocked": false,
-    "comment": null,
-    "slug": "sj1fm",
-    "internalImageId": "img_TvN-OrNssh6r",
-    "sheets": [
-      {
-        "type": "dx",
-        "difficulty": "basic",
-        "level": "4",
-        "levelValue": 4,
-        "internalLevel": null,
-        "internalLevelValue": 4,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "advanced",
-        "level": "8",
-        "levelValue": 8,
-        "internalLevel": "8.0",
-        "internalLevelValue": 8,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "expert",
-        "level": "11",
-        "levelValue": 11,
-        "internalLevel": "11.5",
-        "internalLevelValue": 11.5,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "master",
-        "level": "13+",
-        "levelValue": 13.6,
-        "internalLevel": "13.7",
-        "internalLevelValue": 13.7,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      }
-    ],
-    "keyword": "物語たる迄"
-  },
-  {
-    "songId": "Nefilim",
-    "category": "niconico-vocaloid",
-    "title": "Nefilim",
-    "artist": "MokoP",
-    "bpm": null,
-    "imageName": "ff3349988e3f73b5851fea7563391b243f8b0017f41dea24d76200eef77553d6.png",
-    "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
-    "isNew": true,
-    "isLocked": false,
-    "comment": null,
-    "slug": "nefilim-jlixr",
-    "internalImageId": "img_tLeOnjm8qw9d",
-    "sheets": [
-      {
-        "type": "dx",
-        "difficulty": "basic",
-        "level": "2",
-        "levelValue": 2,
-        "internalLevel": null,
-        "internalLevelValue": 2,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "advanced",
-        "level": "6",
-        "levelValue": 6,
-        "internalLevel": null,
-        "internalLevelValue": 6,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "expert",
-        "level": "10",
-        "levelValue": 10,
-        "internalLevel": "10.5",
-        "internalLevelValue": 10.5,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 377,
+          "hold": 48,
+          "slide": 54,
+          "touch": 44,
+          "break": 72,
+          "total": 595
         },
         "regions": {
           "jp": true,
@@ -755,14 +105,14 @@
         "levelValue": 13,
         "internalLevel": "13.2",
         "internalLevelValue": 13.2,
-        "noteDesigner": null,
+        "noteDesigner": "サファ太",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 438,
+          "hold": 72,
+          "slide": 93,
+          "touch": 60,
+          "break": 83,
+          "total": 746
         },
         "regions": {
           "jp": true,
@@ -777,38 +127,298 @@
         "version": "MAGiCAL"
       }
     ],
-    "keyword": "Nefilim"
+    "keyword": "チェリーポップ"
   },
   {
-    "songId": "Light year (feat.Sea otter club)",
+    "songId": "モニタリング (Best Friend Remix)",
     "category": "niconico-vocaloid",
-    "title": "Light year (feat.Sea otter club)",
-    "artist": "N",
-    "bpm": null,
-    "imageName": "901524ab5b128d1d94c65d496b40d29b291dc804e24d86ec735e58d6e6b56235.png",
+    "title": "モニタリング (Best Friend Remix)",
+    "artist": "DECO*27",
+    "bpm": 132,
+    "imageName": "989924d47d9f6e934fa89f76a4836ca66e2251c0220d39509184bdbebd69f07f.png",
     "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
+    "releaseDate": "2026-12-04",
     "isNew": true,
-    "isLocked": true,
+    "isLocked": false,
     "comment": null,
-    "slug": "light-year-featsea-otter-club-er0yv",
-    "internalImageId": "img_EREI0nPsovVL",
+    "slug": "best-friend-remix-5yfhf",
+    "internalImageId": "img_6voZztHdZAZq",
     "sheets": [
       {
         "type": "dx",
         "difficulty": "basic",
-        "level": "3",
-        "levelValue": 3,
+        "level": "2",
+        "levelValue": 2,
         "internalLevel": null,
-        "internalLevelValue": 3,
+        "internalLevelValue": 2,
         "noteDesigner": "-",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 120,
+          "hold": 10,
+          "slide": 4,
+          "touch": 9,
+          "break": 7,
+          "total": 150
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      },
+      {
+        "type": "dx",
+        "difficulty": "advanced",
+        "level": "6",
+        "levelValue": 6,
+        "internalLevel": null,
+        "internalLevelValue": 6,
+        "noteDesigner": "-",
+        "noteCounts": {
+          "tap": 196,
+          "hold": 14,
+          "slide": 8,
+          "touch": 26,
+          "break": 3,
+          "total": 247
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      },
+      {
+        "type": "dx",
+        "difficulty": "expert",
+        "level": "9+",
+        "levelValue": 9.6,
+        "internalLevel": "9.7",
+        "internalLevelValue": 9.7,
+        "noteDesigner": "発光ビーバー",
+        "noteCounts": {
+          "tap": 282,
+          "hold": 28,
+          "slide": 28,
+          "touch": 16,
+          "break": 14,
+          "total": 368
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      },
+      {
+        "type": "dx",
+        "difficulty": "master",
+        "level": "13",
+        "levelValue": 13,
+        "internalLevel": "13.3",
+        "internalLevelValue": 13.3,
+        "noteDesigner": "けんけん法師",
+        "noteCounts": {
+          "tap": 498,
+          "hold": 24,
+          "slide": 112,
+          "touch": 17,
+          "break": 35,
+          "total": 686
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      }
+    ],
+    "keyword": "モニタリング (Best Friend Remix)"
+  },
+  {
+    "songId": "三不粘をエロい目で見るな",
+    "category": "niconico-vocaloid",
+    "title": "三不粘をエロい目で見るな",
+    "artist": "山本",
+    "bpm": 120,
+    "imageName": "c94424e824eb1c571b6d7c401bf0d2ec6f6130bd31b2931c0529aaa0db196422.png",
+    "version": "MAGiCAL",
+    "releaseDate": "2026-12-04",
+    "isNew": true,
+    "isLocked": false,
+    "comment": null,
+    "slug": "fc80d",
+    "internalImageId": "img_Vxh0HkR5EDtD",
+    "sheets": [
+      {
+        "type": "dx",
+        "difficulty": "basic",
+        "level": "2",
+        "levelValue": 2,
+        "internalLevel": null,
+        "internalLevelValue": 2,
+        "noteDesigner": "-",
+        "noteCounts": {
+          "tap": 117,
+          "hold": 10,
+          "slide": 4,
+          "touch": 12,
+          "break": 4,
+          "total": 147
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      },
+      {
+        "type": "dx",
+        "difficulty": "advanced",
+        "level": "6",
+        "levelValue": 6,
+        "internalLevel": null,
+        "internalLevelValue": 6,
+        "noteDesigner": "-",
+        "noteCounts": {
+          "tap": 185,
+          "hold": 15,
+          "slide": 6,
+          "touch": 24,
+          "break": 3,
+          "total": 233
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      },
+      {
+        "type": "dx",
+        "difficulty": "expert",
+        "level": "10",
+        "levelValue": 10,
+        "internalLevel": "10.0",
+        "internalLevelValue": 10,
+        "noteDesigner": "サファ太",
+        "noteCounts": {
+          "tap": 250,
+          "hold": 66,
+          "slide": 37,
+          "touch": 45,
+          "break": 38,
+          "total": 436
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      },
+      {
+        "type": "dx",
+        "difficulty": "master",
+        "level": "13",
+        "levelValue": 13,
+        "internalLevel": "13.4",
+        "internalLevelValue": 13.4,
+        "noteDesigner": "はっぴー",
+        "noteCounts": {
+          "tap": 483,
+          "hold": 39,
+          "slide": 88,
+          "touch": 73,
+          "break": 64,
+          "total": 747
+        },
+        "regions": {
+          "jp": true,
+          "intl": false,
+          "usa": false,
+          "cn": false
+        },
+        "regionOverrides": {
+          "intl": {}
+        },
+        "isSpecial": false,
+        "version": "MAGiCAL"
+      }
+    ],
+    "keyword": "三不粘をエロい目で見るな"
+  },
+  {
+    "songId": "終わってる料理番組",
+    "category": "niconico-vocaloid",
+    "title": "終わってる料理番組",
+    "artist": "かてらざわ",
+    "bpm": 152,
+    "imageName": "3a7771156b1722af35be03d8be87d6b019186dda9de020bd8944c8282851df22.png",
+    "version": "MAGiCAL",
+    "releaseDate": "2026-12-04",
+    "isNew": true,
+    "isLocked": false,
+    "comment": null,
+    "slug": "m3oxl",
+    "internalImageId": "img_OR0eEgva8JQi",
+    "sheets": [
+      {
+        "type": "dx",
+        "difficulty": "basic",
+        "level": "2",
+        "levelValue": 2,
+        "internalLevel": null,
+        "internalLevelValue": 2,
+        "noteDesigner": "-",
+        "noteCounts": {
+          "tap": 144,
+          "hold": 10,
+          "slide": 4,
+          "touch": 8,
+          "break": 6,
+          "total": 172
         },
         "regions": {
           "jp": true,
@@ -831,12 +441,12 @@
         "internalLevelValue": 7,
         "noteDesigner": "-",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 241,
+          "hold": 15,
+          "slide": 6,
+          "touch": 25,
+          "break": 6,
+          "total": 293
         },
         "regions": {
           "jp": true,
@@ -853,18 +463,18 @@
       {
         "type": "dx",
         "difficulty": "expert",
-        "level": "10",
-        "levelValue": 10,
-        "internalLevel": "10.0",
-        "internalLevelValue": 10,
-        "noteDesigner": null,
+        "level": "10+",
+        "levelValue": 10.6,
+        "internalLevel": "10.7",
+        "internalLevelValue": 10.7,
+        "noteDesigner": "けんけん法師",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 394,
+          "hold": 73,
+          "slide": 43,
+          "touch": 13,
+          "break": 14,
+          "total": 537
         },
         "regions": {
           "jp": true,
@@ -883,16 +493,16 @@
         "difficulty": "master",
         "level": "13",
         "levelValue": 13,
-        "internalLevel": "13.2",
-        "internalLevelValue": 13.2,
-        "noteDesigner": null,
+        "internalLevel": "13.3",
+        "internalLevelValue": 13.3,
+        "noteDesigner": "発光ビーバー",
         "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
+          "tap": 419,
+          "hold": 106,
+          "slide": 81,
+          "touch": 55,
+          "break": 44,
+          "total": 705
         },
         "regions": {
           "jp": true,
@@ -907,136 +517,6 @@
         "version": "MAGiCAL"
       }
     ],
-    "keyword": "Light year (feat.Sea otter club)"
-  },
-  {
-    "songId": "＼ﾕｰﾓｱ／ feat. 結月ゆかり",
-    "category": "niconico-vocaloid",
-    "title": "＼ﾕｰﾓｱ／ feat. 結月ゆかり",
-    "artist": "背面８回宙返り",
-    "bpm": null,
-    "imageName": "5571570595d4eba18163da925ea70e772e4c85ae1d066a6ba79c1b50c80c4759.png",
-    "version": "MAGiCAL",
-    "releaseDate": "2026-11-27",
-    "isNew": true,
-    "isLocked": true,
-    "comment": null,
-    "slug": "feat-j3wc7",
-    "internalImageId": "img_8G812i-WX12E",
-    "sheets": [
-      {
-        "type": "dx",
-        "difficulty": "basic",
-        "level": "4",
-        "levelValue": 4,
-        "internalLevel": null,
-        "internalLevelValue": 4,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "advanced",
-        "level": "7+",
-        "levelValue": 7.6,
-        "internalLevel": "7.8",
-        "internalLevelValue": 7.8,
-        "noteDesigner": "-",
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "expert",
-        "level": "11+",
-        "levelValue": 11.6,
-        "internalLevel": "11.7",
-        "internalLevelValue": 11.7,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      },
-      {
-        "type": "dx",
-        "difficulty": "master",
-        "level": "14",
-        "levelValue": 14,
-        "internalLevel": "14.3",
-        "internalLevelValue": 14.3,
-        "noteDesigner": null,
-        "noteCounts": {
-          "tap": null,
-          "hold": null,
-          "slide": null,
-          "touch": null,
-          "break": null,
-          "total": null
-        },
-        "regions": {
-          "jp": true,
-          "intl": false,
-          "usa": false,
-          "cn": false
-        },
-        "regionOverrides": {
-          "intl": {}
-        },
-        "isSpecial": false,
-        "version": "MAGiCAL"
-      }
-    ],
-    "keyword": "＼ﾕｰﾓｱ／ feat. 結月ゆかり"
+    "keyword": "終わってる料理番組"
   }
 ]
